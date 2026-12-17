@@ -1,0 +1,338 @@
+{
+  "e426cd91766537d3130a76f8f52d18e17a83985248f18e0c780842479d7933d9": {
+    "principal": "fd037462a1356d3577630eeeaa26620929089194902b8762f88c6de35f11cc2b",
+    "motivo": "As oito fotos da pasta de La Liga coincidem com originais do álbum retrô de dez fotos, incluindo a capa. Preservar o código retrô já integrado."
+  },
+  "d6661a97ae805930574e7fc093b83932f66cb0310c59e797bfbbb4bff4dc9641": {
+    "principal": "7492cafebdf580dcecd9b41844a6657dcf49b1d813d760d16add5d0159f9f3a9",
+    "motivo": "Duas séries fotográficas da mesma camisa feminina branca do Real Madrid: escudo bordado, gola cruzada preta e dourada, três listras douradas, painéis laterais pretos, barra traseira preta alongada e AEROREADY. O segundo conjunto mostra a mesma peça em outro cabide e fundo."
+  },
+  "86d78b5b1ee380c999f8ee00111d02358ef9a8bb458f90950e3101bbfb62a3a2": {
+    "principal": "9852c94245f6a960eeb49102611246a75b80e1fb61755a6d7b7ecbc7365fdb45",
+    "motivo": "Conferência visual das duas folhas e do álbum numérico. As 11 fotos distintas da pasta estão presentes na principal por SHA-256 de origem."
+  },
+  "be18f33b110d9daea5c012e377e29eac07fee65ba5527bfa63d998f249249100": {
+    "principal": "d57cd9935994ef26b7f593442f5dc2a8637b3767b5ffd402b3912b9ee92d274b",
+    "motivo": "Conferência visual das duas folhas e do álbum numérico. As 10 fotos distintas da pasta estão presentes na principal por SHA-256 de origem."
+  },
+  "d505438d44f222563c80daad069e13f4aba0666fc1c810ad6b01de173312139c": {
+    "principal": "62b2e8e7457b24a4a73475881a46182da03417af146b7accccd6c55fded13e50",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 14 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "045efe5233d85e715b01909be623849ad12f6c2e9052f6a685cc9c37fa838149": {
+    "principal": "f5ca0a07d7b70c1a193aa303906d76a9feaed9297e6dbc742e0add4a2c9b2b7c",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 7 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "afe53035a8e7e71f321ad76bea40bd68831455ebe1f672a462b0d1972fdfd5c4": {
+    "principal": "16090a4c80f540ecd4b6c8091a791014043a73d720c7a6d1e2fdd3cf2d22f71a",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 6 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "9ddad185dccf7f72b2a21c2bf7340f5b6251fc9756b177a10cc4f7d8b2da0beb": {
+    "principal": "8b344a024ab88c8735e274dc870fee15779dbe54b1bfaaf58159281223522e3c",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 8 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "28eca4181127b31f93ec558d80a0e155b810dd8f067849f4b8a4140c9120a3bb": {
+    "principal": "8078c9f022699c9ada31dba71f9105fd83c83f9945d706971d60d58ecd0f97ac",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 8 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "f6af74af04b5b0b28b892b349f7d8a5501dfb10f4f9ffa2514409d5fe6a1a2ed": {
+    "principal": "b36568744839490301b70c8654d9ca54d06db9f3e4780114111a3fa31b8cae73",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 9 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "59ca731b352cdaa7a3307ce9ac54de7807b2486a88e0300a37f6c49bf0f5bf14": {
+    "principal": "72beeee72468ceec8ad6431d4d17697765f5fac5f16592add42aec89318799f3",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 9 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "9f7957f31af9d6982ffe32411779e6cf5420bd300a1fcd3f517d942301e93254": {
+    "principal": "6de5db5a3259749c6c0396f53e040ab942052eceb2e0923bff51d371e60e55dc",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 7 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "c3a469a03f2e36b27aa9be5f6b414536424670fdf47f64300ad85ffb87831753": {
+    "principal": "a4df30bfffd184f694cf6c8b7b117637c0829022c8eb4255c4244047525f3f6a",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 6 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "73d4c7365d5906468f06526819b92837e1e7f9135974aa7f4e7ae5120476a964": {
+    "principal": "859105c2cd414cfca00ee3681d0e3ab12f7b29ceaf5ba1166556ff46fbef097b",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 6 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "9ff9ff7e049373b3acc63c9ec5959f6be920583e8f330e143dc044bb6d2d5c29": {
+    "principal": "41153428f51abd031d1535e6ddb19b8339cd55617f6602fac06ad8c498d882c2",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 11 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "564b126ca07643d7d66654e28a8e9f1798352732855ad54117bd0c0c418b81bc": {
+    "principal": "045e1ebf8ff4b1b2d893d1f82d3abca5017577ef3d1cd6167a0a4e2c99a4fd2d",
+    "motivo": "Mesma sessão fotográfica confirmada nas folhas: as 11 posições correspondem individualmente; diferença média máxima por canal em escala de 0 a 255: 1.40."
+  },
+  "30323b227605cfcf580d565ce0159e918867c7f5a31ba7d5fae0bb90f1b857e6": {
+    "principal": "c516ea835d0ce0d4894fca55eef49cde080c250aa6c9ef357f890220a3e7e605",
+    "motivo": "Mesma sessão fotográfica confirmada nas folhas: as 10 posições correspondem individualmente; diferença média máxima por canal em escala de 0 a 255: 1.44."
+  },
+  "01b654718dc53e210b85670230782d709f92676e36175746d567ecd4b6323ae0": {
+    "principal": "301723a8d26980628fe3af03e834e6ee7e3d85c505579ad9bf92a4f3d3f5f591",
+    "motivo": "Mesma sessão fotográfica confirmada nas folhas: as 11 posições correspondem individualmente; diferença média máxima por canal em escala de 0 a 255: 1.68."
+  },
+  "85b56a6c5507254ca2ddaa86d39a85be23d1b9b16132cbd41f35a2f0aaef3827": {
+    "principal": "05e75abcec7c9d77f2a27d8fab56de2c0d99dcb66f53833fc92619dad6e2ef9b",
+    "motivo": "Mesma sessão fotográfica confirmada nas folhas: as 10 posições correspondem individualmente; diferença média máxima por canal em escala de 0 a 255: 1.61."
+  },
+  "e979f8ff951671242ba03c365357f60428523a309dd58bdab468d9a7cb7222c7": {
+    "principal": "191bda8213c5ba5461c625b9b145032f7a0726376184ac1e591d0bf08316a7d3",
+    "motivo": "Mesma sessão fotográfica confirmada nas folhas: as 10 posições correspondem individualmente; diferença média máxima por canal em escala de 0 a 255: 1.89."
+  },
+  "e20af94f190ca2cf85b7dd340c30833f6e7801032dd554656cf69eda5c2cd0fe": {
+    "principal": "4eda2b053f8000ba7d128b800a8e7c5868d1cb2d009dd3c8265fcd3f32dc72a6",
+    "motivo": "Mesma camisa e mesmo álbum numérico confirmados nas duas folhas. 11 fotos em comum por SHA-256 do original. Incorporar todas as fotos distintas e preservar o código da ficha principal."
+  },
+  "b902c892c228df6e8b77cb3c65f1713d578676c3103b506a082b4969ac26d750": {
+    "principal": "4195c317421da2c8bd3e1fe968371f5c74a5331be43da7e59e72a9a5182657a1",
+    "motivo": "Frentes, costas e detalhes ampliados confirmam gola assimétrica preta e verde, mesma posição de Rakuten e UNICEF, escudo bicolor, punhos e costura raglã da mesma camisa rosa."
+  },
+  "c5681e239470b638d9f266cbe27fd3c4e2433caca1b617da24a881e1d12d043d": {
+    "principal": "4d12b31bc3d2c1f83fe54f7e248c210abcfb5f2ececa90ec439eb4fee1c08e45",
+    "motivo": "As duas sessões mostram a mesma gola em V de frisos tricolores, duas faixas azuis nas mangas, trama acetinada vertical, escudo Droit au But e inscrição Panasonic. Fotos distintas conservadas."
+  },
+  "ca7d735b10cab80ddda221bcaa86a6092e7a3addf199533b31161b9f37d7cbf4": {
+    "principal": "8d671c73361117b3a60d87a7a3dafb3d69f8c574473f61254c3eaa13eed526fa",
+    "motivo": "Milan: inscrições douradas da final de Atenas, bwin, vivos do tronco e mangas longas, incluindo emblema no punho. Conferência visual das duas sessões, preservando as tomadas distintas."
+  },
+  "56261fda7d04b759cda4bde609195f013039faae165397b76b1daa7723745632": {
+    "principal": "8d671c73361117b3a60d87a7a3dafb3d69f8c574473f61254c3eaa13eed526fa",
+    "motivo": "Milan: inscrições douradas da final de Atenas, bwin, vivos do tronco e mangas longas, incluindo emblema no punho. Conferência visual das duas sessões, preservando as tomadas distintas."
+  },
+  "cd2bbadf3b93a46aff93ae3f161ac0e0a2f4c4693a5b9db1f0180ddc0fb4774b": {
+    "principal": "24ca7b979f8ce344a476aa888e7dd2ac039558d9479f52fb789cae9160909f40",
+    "motivo": "Fiorentina: gola polo com vivo branco, mangas com recortes horizontais, Nintendo, FILA, brasão e etiqueta A.C. Fiorentina na barra. Conferência visual das duas sessões, preservando as tomadas distintas."
+  },
+  "2e924ff427dee6790acdb22901a9d8983d503409383b97b5ccf76b26e72bd6f0": {
+    "principal": "24ca7b979f8ce344a476aa888e7dd2ac039558d9479f52fb789cae9160909f40",
+    "motivo": "Fiorentina: gola polo com vivo branco, mangas com recortes horizontais, Nintendo, FILA, brasão e etiqueta A.C. Fiorentina na barra. Conferência visual das duas sessões, preservando as tomadas distintas."
+  },
+  "68cbc171263a17ebb0fe7c07d7a5ddfd42e617527b63484b34146959b2ce2966": {
+    "principal": "950723d00d4074d887e98bd440943e47f47bfcd3c5c1e1d484786d9416ce3e5b",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "1bee088d80fc334db4efbc172dcb87e0fa846de4e53e2f11bbbb1753ad7ceb05": {
+    "principal": "8f5625e2ee46a9e81b0ff572f7b2907981c61cf21c69f2b3cdc60f4af57331e3",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 10 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "a91cd9dee2663730be9bd5a8067dc41843a991605c48af889bfecbd2ef8cea67": {
+    "principal": "c2959aa2052a2055b772d5b868bba477821bc8f59df930d6e3adc00db887b7a0",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 11 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "95ad95cfe7adafa667cf5b74bf7203c9ee12a56ed9a1137e81510e50e39e5a90": {
+    "principal": "413fd446abe4bfb5eee73dea0cc01cad1a0ac5697d4a04fac972d551fea7a20d",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "45cea1f331db36e8136d16426243de374d07a5d1c31390f5766c74e1ba90d607": {
+    "principal": "4e4084bf80daee3f8b343b49cd4e0beb704ed86500d06ad85aa8bba002815f20",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "d49335aeb3e507ca662e3a657ecdc4873622bd930411ba0581581ae5f1cf0ed1": {
+    "principal": "ff3be4d244770c2a056bfc73bb16aafcef019e605d62c96939d55076fe90ed92",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "9c9c53ed90220972c599ef57d4f25ee9b2411387cec7a5d2c653d5de1286dcdd": {
+    "principal": "ab2035e5e4fea4539e9d4d85d616efe77c2fe1b9327026e8cb3efa6a1809db26",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 4 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "89b399ee4cd4e0df6cf5ff3ee49a80972e68fb59b705847b0022e59805454d56": {
+    "principal": "ebcb7fb48fc643997b377c43d1f4307e9d1b972e91e1513d489d948144e36c3d",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "852befedb388a727bb25fdbc82fcdb66640666d24c4b0460d62f630b61615675": {
+    "principal": "e3476312ff4c99b28012bedf1c80f065c73b39fe6a25f9e39a105b2697de4184",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 4 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "1f9c80e88aa79dcd4b3f92b657afacefb704058aef920bb91726b03be7b0cbf5": {
+    "principal": "44a25dc35f7faf302dd6a54af6d87689f68b053bdba99b08b29ac9f09104809a",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 10 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "27d174fdfcb53e4f41b51dfc74d545fd3f2a354b137f3eb3ad919933c04d59ec": {
+    "principal": "06fce60c71abd382a16a1edc74286f50a0697e0cd3ec9068bd632a974260e766",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "c37b6887915e9e883f90a2f8ede04f368028fc793a5cba0463278d32b77ccb63": {
+    "principal": "ec6ee85f01219f11698ba5d4c5577c98505b87c24e4c016af9feaebf46a45c08",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "83228ff73e84770d2013c23aeafb8dd1bee4cf086be5def9fe8489ddbab6f3a1": {
+    "principal": "952273b6d0d759411be580137bbeba55a2545f3ef0d86996825cd56880c0552f",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 8 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "416c76a62df8998b493f70f3669263ec6fbbeaa75edd94d408ca02d0e23ab1a3": {
+    "principal": "838006e55a5b6555cb62b0f57c878a0845cb58f4219bd4c44f27a4dceeb0fc28",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "65fae6404fa8ce11f98d555503ff9af369b4a651a23ed0e61403a10e71b87216": {
+    "principal": "564826ea18ff9de13dc2c947ad8909a9c0ab7e70ac0650ba49b0cbc74ee2c5df",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "b404595ef50cafb012c91b889fa2d0485e909a360a6f37817b6e2792d15bb9fb": {
+    "principal": "4d12b31bc3d2c1f83fe54f7e248c210abcfb5f2ececa90ec439eb4fee1c08e45",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "41792ecaf698dfdbca2d25b3bc031a4af6a03357c46cf21e0a20faca9fbf4e87": {
+    "principal": "597ba1149bd3824fa62816fed537ab8959b9a3caaa6121f1788372a3df387bbc",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 8 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "1557fef50d7b118eb94f7710aa33a255080323990636bd37cb953088bb5be443": {
+    "principal": "bfd51ce3d23c16cf0976e42322460b8a1ce758cf741bcc43a885d26c621c3c0c",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 11 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "f67fb2d1ce029ac4490b8c0df43aab2b0b3838fe93bb000bb349ca5bbfb61494": {
+    "principal": "d1b13b7fc7c52ce79e791f0558c517b5daf67e531c571f4e7f3eb49704f0b494",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 10 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "a5bec701748342f8d1eb193b02f49234b0d22ba5300a90c96f48866d3d483eb4": {
+    "principal": "dfe69c56d500c18fa6d7193f3a10c712fc5baf4fea3c0f838419efa30ca11dbd",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 10 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "a5828442f89a7bea51298c66ca713dbbf4764c8c8a150fbb8f17362940245928": {
+    "principal": "051acbabf10584513e1bf7a213131399a0a8152574f51eaf554747604edb91be",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "c1e8133712fc3c430a8724218ff5ab4913062ba7172726c5823fd4c7196836d1": {
+    "principal": "cc48914b808afa6a4291900888c57a69370a7b984b9944974aeefab9ad9a02aa",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "ebf0985b5379a3d7619f213c66eafdff3ef5f30fc69121839db26dada5155cf7": {
+    "principal": "508f6b8c4ca8f6a3c364370b50dcdab0596a785457e10612c56b88bf1b717333",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 8 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "657c74a6cde61946cbc4f4119e4ba684e906d66bc9aa06bdd5abc4df11124681": {
+    "principal": "a151aebf6f4e46ca7795a1965fa756c7d28d4ccab18d13b199365f96089430d4",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "f7bd8d576606ee6fb183e98c61322841a0036bb866d9fc98e6833c3bdec05f14": {
+    "principal": "a151aebf6f4e46ca7795a1965fa756c7d28d4ccab18d13b199365f96089430d4",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 4 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "aecc743b361a5be6ac83ed204d870366b88aec3ecdc6937b6bb914b5c2de356c": {
+    "principal": "9e5b21018e26af9257b68e76179185ee19281e35bc9324212406e5ac06017c4e",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "ac4e4164693f678eec464c2ca071749d76dca04bfd47a9051ae33f47010aa31c": {
+    "principal": "4e4067ba15622c33dd2f5e5cd00d5d2ea06714ade09e9db5870afe2a829ba9ee",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "f617c340c225d171d4e9bbd70f86e03fba98a24d3098c9a471ce686df3f63340": {
+    "principal": "32bdf0610ade89bbcc50dd8434da46b432eee5413a5084252965e66922519091",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "f13fcf925c6d4d3fa05455a524de1982c400b3bc196be1e1a3860faea932d601": {
+    "principal": "db95db38eb9d1ee7c2eb2e9e6e468fed751244ca8f1287b907e155164359639f",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 5 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "9815ddb8223b018b0cba73b307d5bbf44b78248c9fe0720458f8a03628726a41": {
+    "principal": "dbca86b681101fbe685084a862b483ac6667d1a3edfc3f1596de5fe6cfa9d2a2",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 2 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "9cfdfdbb78355e919c8e38e9b0776f0acd82e1934d95ce07af40af4088ae9c17": {
+    "principal": "6e01f4a0f51ccaafb682f9c93520925508820c60160dd27b1e9274d6a976a3f3",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "61292b03826b45b2cab4b4ea4edd0c4e0980374778cccf217cd5d556a350d069": {
+    "principal": "e54daadb308441d6405eac569641964c2f1db991dec504cd289444e27b9970d4",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 5 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "c322a166b591c7c9e9fd1ae9de470324b91b06ba48fa4433c5f72612dfa17770": {
+    "principal": "6eaff1e754f759ea58a2e65cc3275e290632b7196950d7a070d0bd474cecccf5",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "6eb8c9dcc77d14293a4a0ceeb9a8ad246a3943142b49b0b8dbfcc2e6a724a16a": {
+    "principal": "97159c30340933714cb82c660484d95fcfdfbb639ccb545e03d885ac866c2583",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 8 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "caa0002d72f6ea4202d3aa16eb2d9ba49e4189ad2a3031281107e8e4adb1dbc4": {
+    "principal": "c88d6287e7cdba6b5b56ff0012ae0eb99c81d62c8959440bc41af1a7f9960c92",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "751d4f2eef78c073cb181f0976d79fcf5c6c25fe11d5d2d183847d5d8695f91d": {
+    "principal": "72198285b688675b1911209ce6515ced1b86885fe4070fadf571b3509fd778b8",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 8 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "fa1bf34a3062e491a57cf5f5f5c503379f745c1078b0fdfa8ba08ce82bda2cb6": {
+    "principal": "3df388c7d49e4252f3066a5ad225f56b0161f65252543c5516244f0298aaaed7",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "92b82054621a9b2564160ef28d8bda04dbc60f2b94feddf421064be843518914": {
+    "principal": "28f1b99d458e2648fcbaea89d670a08017210ffd677d5608815c40bad8e22138",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "96388e55202d894bd8bd82446640fa4facc48b67237d94ac6fde74b3658abeba": {
+    "principal": "78b5fcc412ca559c3ced94f09e0b11452c057179f00d7043d0d898e0109583d8",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "8e22cdd0916b4b89c21f9d7bee48e9c556f6253eedfc7cb8a8a38326d80164f9": {
+    "principal": "b921148e6ed459ba3f76cd4a5f487d55c2f77a43877ca7d08b4e74312d1e87f2",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "d4230069fc50cb4f33aec97022129c7540f9b889468d89ae8615bc764badc247": {
+    "principal": "ef46061b87bcc87b096d49f93cd28497d2900f30ed93674b95f592ae65b1ae22",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "2d3ea6f99cc0d6242663179817277ca208ed0b349a8d2c66a8cfd87b2697a7a2": {
+    "principal": "76740e6e8cdfd6aae0faa0dc9664f50c7918f716a56bd08eb9357f10c841578e",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "73af3cfe680cf6d95796d03910bad21555788048008c57a2ce72c07ee70ccf76": {
+    "principal": "1b672311cdd198ce703c8337f3fd9d50556b695cfdaa206509e1ea15eae39d57",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 10 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "8aa9c13f811b90fafe96cb1cd58a82c29ea0dfb5f6758cedbe7401801843890e": {
+    "principal": "a011d5d29fd1570bf185e96c633a108f6e11612de155da23a4de257f570ba3c3",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "62bdc50c4d5a42618d45cbddac5b14491bb863f910a83485d95d107e3dc912ee": {
+    "principal": "84b269116bb9ae0dcdf1830d51ee205c5274092f6872f47b376d992278be38ff",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 13 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "a2a7f95386c187fb0214a9bdea989847ff38f5e31fc704b83c0f00b60c0aa059": {
+    "principal": "d2fa6ec65add6b510c8f93683a7610f8663fc9272c9a1540483346aabe74a973",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 8 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "85f5924d9cdcc7ded8d28184675d31eaa62f6a8624f4850102b7694c929fed4c": {
+    "principal": "383676dcb23e28d45fee38944d383acaca15ab5f932218703142284608e0d15b",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 7 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "337cafd60b71eed07dac8bd4774ca56fe5e7f6c629d0c52d044df6809856bc96": {
+    "principal": "6178db3955c1878fa50dce98d5918cd11defe6c39ba57b5473089d7484a750d2",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 6 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "11d2c93e003354c1a4fd35a0c839beda0f319dad68bb68042bf6bb43b8d3b45a": {
+    "principal": "e43a9dc9be1a397aa2b6183eff6067cd21cfc5d63d0bd7d5e8d8bdce1d942e51",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 11 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "33cf0abcab3d0104fc2659ba28a3ea00deebbd7c71a54b5cec3b37ae264bec45": {
+    "principal": "c850e771e5ad5d9f46cf256af5b5d539a38464602ab9c0d8186a894ccffd2122",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "959f191430b514aace0d1a538c653e09f5bfd2f5938521cccb8e800afa936c54": {
+    "principal": "a805e976eb078c90e05b2f69a67b354bd6db675ec18b3767a17b3b58c7d53c60",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 11 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "5f93c018931d2ae1afbdfb47b4339fcceafe65017cf60b82bede7667b92af8bd": {
+    "principal": "d7350d10dd3d4fa5de44557a4af113ebde7e36f9b580efde1e35d99b0f78c8f9",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "cd5222f62dce9617132bc9079b1aeac5bcd604e8d8eb5928a508d1b5f71e9ce7": {
+    "principal": "b381c17cd8d146b91078badcaedc856a10459259654d1e494852a7d0dff481e3",
+    "motivo": "Mesmo álbum e mesma camisa confirmados visualmente. As 9 fotos do conjunto menor coincidem por SHA-256 do original. As demais vistas foram conferidas individualmente."
+  },
+  "1fa66288c14f5b4bf801988554931530827a84c87271651943cc6df18b3e4e77": {
+    "principal": "91d59e82f97b723d744a135fd4234c42f1cd3124feaeda294bdd249311968839",
+    "motivo": "Sessão confirmada visualmente: 11 fotos correspondentes em posição, fundo e camisa. Fotos adicionais preservadas."
+  },
+  "b71d6021ef5431078c9e8bb1cb20ee188e43457ddd1240b78a479404bf885442": {
+    "principal": "d4125f0d8feb45fd5a3b86089d69216f3c775e9343adda4df273920d06a39a2e",
+    "motivo": "Sessão confirmada visualmente: 12 fotos correspondentes em posição, fundo e camisa. Fotos adicionais preservadas."
+  },
+  "74ff227950ab2a0991027410b3587a105bf27ed2aebafcfce6e6d2eadf5499c2": {
+    "principal": "19db99283851f4edf4799429ff450479ae748c6a3b5c295e669092288341ad4f",
+    "motivo": "Sessão confirmada visualmente: 12 fotos correspondentes em posição, fundo e camisa. Fotos adicionais preservadas."
+  },
+  "2b39ae5b11c52aa8e8433855a641dc71c941d6c762064ca6afe1d0093a3a1210": {
+    "principal": "07c192a7ea6995d75bf4c3358c39cc28ce82a556387ed2dd0a6bd01576237434",
+    "motivo": "Sessão confirmada visualmente: 10 fotos correspondentes em posição, fundo e camisa. Fotos adicionais preservadas."
+  }
+}

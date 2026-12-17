@@ -1,0 +1,40 @@
+{
+  "pastas": 2176,
+  "grupos": 1897,
+  "repeticoesExatasDePasta": 279,
+  "gruposValidados": 1611,
+  "gruposEmRevisao": 286,
+  "fusoes": 84,
+  "fichas": 1527,
+  "fotosNaVitrine": 14630,
+  "secoes": {
+    "Clubes": 919,
+    "Seleções": 425,
+    "Femininas": 183
+  },
+  "fotosPorSituacao": {
+    "integrada": 14630,
+    "revisar": 2763,
+    "duplicada": 2990,
+    "revisao_da_foto": 23
+  },
+  "lotes": {
+    "mag": {
+      "integrada": 7860,
+      "revisar": 1476,
+      "duplicada": 65
+    },
+    "frost": {
+      "duplicada": 1065,
+      "integrada": 4816,
+      "revisar": 1107,
+      "revisao_da_foto": 22
+    },
+    "retros": {
+      "duplicada": 1860,
+      "integrada": 1954,
+      "revisar": 180,
+      "revisao_da_foto": 1
+    }
+  }
+}

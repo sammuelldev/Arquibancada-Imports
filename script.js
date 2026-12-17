@@ -1,32 +1,13 @@
 const WPP = '5581998628808';
 const PER_PAGE = 12;
-const PRODUCT_FALLBACK_IMG = 'img/product-placeholder.svg';
-const moneyFormat = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
-
 let currentFilter = 'todos';
 let currentSearch = '';
 let currentTeam = '';
-let selectedSize = '';
 let currentProduct = null;
 let currentPage = 1;
-let galleryIndex = 0;
-let detailRequest = 0;
 let facetFilters = {};
-const facetLabels = { pais: 'País', liga: 'Liga', time: 'Time ou seleção', temporada: 'Temporada', modelo: 'Uniforme', versao: 'Versão', retro: 'Retrô' };
+const facetLabels = { liga: 'Liga', timeSelecao: 'Time ou seleção', temporada: 'Temporada', versao: 'Versão', retro: 'Retrô' };
 let catalogState = 'loading';
-
-/* ══════════════════════
-   CARRINHO
-══════════════════════ */
-let cart = [];
-
-function formatPrice(value) {
-  return CatalogSearch.price(value) === null ? 'Preço sob consulta' : moneyFormat.format(Number(value));
-}
-
-function productPrice(product) {
-  return CatalogSearch.price(product.preco);
-}
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, char => ({
@@ -34,194 +15,23 @@ function escapeHtml(value) {
   })[char]);
 }
 
-function imageSource(path) {
-  const value = String(path || '').trim();
-  if (value.startsWith('https://') || value.startsWith('http://') || value.startsWith('img camisas/')) {
-    return escapeHtml(value);
-  }
-  return PRODUCT_FALLBACK_IMG;
-}
-
-function productSizes(product) {
-  if (!Array.isArray(product.tamanhos)) return [];
-  return product.tamanhos.map(size => typeof size === 'string'
-    ? { nome: size, status: 'disponivel' }
-    : size
-  ).filter(size => size && size.nome);
-}
-
-function isProductSoldOut(product) {
-  if (product.esgotado === true || product.disponibilidade === 'esgotado') return true;
-  const sizesForProduct = productSizes(product);
-  return sizesForProduct.length > 0 && sizesForProduct.every(size => size.status === 'esgotado');
-}
-
-function availabilityLabel(product) {
-  if (isProductSoldOut(product)) return 'Esgotado';
-  return product.disponibilidade === 'pronta_entrega' ? 'Pronta entrega' : 'Encomenda';
-}
-
-function versionLabel(version) {
-  return version || 'Camisa';
-}
-
-function addToCart(product, size) {
-  if (isProductSoldOut(product)) {
-    showCartToast('Este produto está esgotado');
-    return;
-  }
-  const selectedSizeLabel = size || 'A confirmar';
-  const existing = cart.find(i => String(i.id) === String(product.id) && i.size === selectedSizeLabel);
-  if (existing) {
-    existing.qty++;
-  } else {
-    cart.push({
-      id: product.id,
-      time: product.time,
-      nome: product.nome,
-      img: imageSource(product.img),
-      size: selectedSizeLabel,
-      qty: 1,
-      price: productPrice(product),
-    });
-  }
-  renderCart();
-  openCart();
-  showCartToast('✅ Adicionado ao carrinho!');
-}
-
-function removeFromCart(id, size) {
-  cart = cart.filter(i => !(String(i.id) === String(id) && i.size === size));
-  renderCart();
-}
-
-function changeQty(id, size, delta) {
-  const item = cart.find(i => String(i.id) === String(id) && i.size === size);
-  if (!item) return;
-  item.qty += delta;
-  if (item.qty <= 0) removeFromCart(id, size);
-  else renderCart();
-}
-
-function cartTotal() {
-  const totals = CatalogSearch.totals(cart);
-  return totals.pending ? null : totals.subtotal;
-}
-
-function renderCart() {
-  const el = document.getElementById('cartItems');
-  const totalEl = document.getElementById('cartTotal');
-  const badge = document.getElementById('cartBadge');
-  const totalQty = cart.reduce((s, i) => s + i.qty, 0);
-
-  badge.textContent = totalQty;
-  badge.style.display = totalQty > 0 ? 'flex' : 'none';
-
-  if (cart.length === 0) {
-    el.innerHTML = `
-      <div class="cart-empty">
-        <div class="cart-empty-icon">🛒</div>
-        <div>Seu carrinho está vazio</div>
-      </div>`;
-    totalEl.textContent = 'R$ 0,00';
-    const note = document.getElementById('cartSubtotalNote');
-    if (note) note.hidden = true;
-    return;
-  }
-
-  el.innerHTML = cart.map(item => `
-    <div class="cart-item">
-      <div class="cart-item-img">
-        <img src="${item.img}" alt="${escapeHtml(item.nome)}" loading="lazy" onerror="this.onerror=null;this.src='${PRODUCT_FALLBACK_IMG}'">
-      </div>
-      <div class="cart-item-info">
-        <div class="cart-item-team">${escapeHtml(item.time)}</div>
-        <div class="cart-item-name">${escapeHtml(item.nome)}</div>
-        <div class="cart-item-size">Tamanho: <strong>${escapeHtml(item.size)}</strong></div>
-        <div class="cart-item-price">${formatPrice(item.price === null ? null : item.price * item.qty)}</div>
-        <div class="cart-item-qty">
-          <button type="button" data-cart-action="decrease" data-cart-id="${escapeHtml(item.id)}" data-cart-size="${escapeHtml(item.size)}" aria-label="Diminuir quantidade">−</button>
-          <span>${item.qty}</span>
-          <button type="button" data-cart-action="increase" data-cart-id="${escapeHtml(item.id)}" data-cart-size="${escapeHtml(item.size)}" aria-label="Aumentar quantidade">+</button>
-          <button type="button" class="cart-item-remove" data-cart-action="remove" data-cart-id="${escapeHtml(item.id)}" data-cart-size="${escapeHtml(item.size)}" aria-label="Remover produto">🗑</button>
-        </div>
-      </div>
-    </div>
-  `).join('');
-
-  const totals = CatalogSearch.totals(cart);
-  el.querySelectorAll('[data-cart-action]').forEach(button => button.addEventListener('click', () => {
-    const { cartAction, cartId, cartSize } = button.dataset;
-    if (cartAction === 'remove') removeFromCart(cartId, cartSize);
-    else changeQty(cartId, cartSize, cartAction === 'increase' ? 1 : -1);
-  }));
-  totalEl.textContent = totals.pending ? 'Total a confirmar' : formatPrice(totals.subtotal);
-  const note = document.getElementById('cartSubtotalNote');
-  if (note) { note.hidden = !totals.pending; note.textContent = totals.subtotal > 0 ? `Itens com preço definido: ${formatPrice(totals.subtotal)}. Os demais serão cotados pela loja.` : 'A loja confirmará os valores antes de finalizar o pedido.'; }
-}
-
-function buildCartMsg() {
-  const lines = cart.map(i => {
-    const product = catalogProducts.find(item => String(item.id) === String(i.id));
-    const status = product ? availabilityLabel(product) : 'A confirmar';
-    return `👕 *${i.time} - ${i.nome}*\n   Tamanho: ${i.size} | Qtd: ${i.qty} | ${formatPrice(i.price === null ? null : i.price * i.qty)}\n   Disponibilidade: ${status}`;
-  }).join('\n\n');
-  return encodeURIComponent(
-    `Olá! Gostaria de fazer o seguinte pedido:\n\n${lines}\n\n` +
-    `💰 *Total: ${cartTotal() === null ? 'A confirmar com a loja' : formatPrice(cartTotal())}*\n\n` +
-    `Poderia me passar mais informações para finalizar?`
-  );
-}
-
-function checkoutCart() {
-  if (cart.length === 0) return;
-  window.open(`https://wa.me/${WPP}?text=${buildCartMsg()}`, '_blank');
-}
-
-function openCart() {
-  const drawer = document.getElementById('cartDrawer');
-  drawer.classList.add('open');
-  drawer.setAttribute('aria-hidden', 'false');
-  const overlay = document.getElementById('cartOverlay');
-  overlay.classList.add('open');
-  overlay.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'hidden';
-}
-
-function closeCart() {
-  const drawer = document.getElementById('cartDrawer');
-  drawer.classList.remove('open');
-  drawer.setAttribute('aria-hidden', 'true');
-  const overlay = document.getElementById('cartOverlay');
-  overlay.classList.remove('open');
-  overlay.setAttribute('aria-hidden', 'true');
-  document.body.style.overflow = document.getElementById('productPage')?.classList.contains('open') ? 'hidden' : '';
-}
-
-function showCartToast(msg) {
-  const t = document.getElementById('cartToast');
-  t.textContent = msg;
-  t.classList.add('show');
-  setTimeout(() => t.classList.remove('show'), 2200);
-}
-
-/* ══════════════════════
-   MAPA DE LABELS
-══════════════════════ */
-const ligaLabels = {
-  ...Object.fromEntries(CATEGORIAS_CATALOGO.map(category => [category.id, category.label.toUpperCase()])),
-};
+const ligaLabels = Object.fromEntries(CATEGORIAS_CATALOGO.map(item => [item.id, item.label]));
 
 function prepareProduct(product) {
-  const result = { ...product, nome: product.nome, secaoLiga: classificarProduto(product), pais: product.pais || '', ligaLabel: product.competicao?.trim() || ligaLabels[product.liga] || 'OUTROS' };
-  const legacyModels = { casa: 'Casa/Titular', titular: 'Casa/Titular', fora: 'Fora/Visitante', visitante: 'Fora/Visitante', terceira: 'Terceira', goleiro: 'Goleiro', especial: 'Especial', treino: 'Treino', windbreaker: 'Windbreaker' };
-  if (!product.modelo && legacyModels[CatalogSearch.normalize(product.versao)]) {
-    result.modelo = legacyModels[CatalogSearch.normalize(product.versao)];
-    result.versao = '';
-  }
+  const key = normalizarNome(product.liga);
+  const league = [...LIGAS_COM_ABA].find(id => [normalizarNome(id), normalizarNome(ligaLabels[id])].includes(key));
+  const liga = league || product.liga;
+  const result = { ...product, liga, ligaLabel: ligaLabels[liga] || liga,
+    ligaGrupo: league || (liga ? 'outros' : '') };
   result._searchText = CatalogSearch.searchText(result);
   return result;
 }
+
+function whatsappLink(product) {
+  const message = 'Olá! Gostaria de consultar ' + product.nome + ' (código ' + product.codigo + ').';
+  return 'https://wa.me/' + WPP + '?text=' + encodeURIComponent(message);
+}
+
 let catalogProducts = [];
 
 document.addEventListener('catalog:status', event => {
@@ -237,16 +47,8 @@ document.addEventListener('catalog:status', event => {
   status.setAttribute('role', state === 'error' ? 'alert' : 'status');
 });
 
-document.addEventListener('catalog:firestore-products', event => {
-  const remoteProducts = event.detail.map(({ id, data }) => prepareProduct({
-    ...data,
-    id: `firestore_${id}`,
-    firestoreId: id,
-    img: data.thumbnail || data.img || data.imgs?.[0] || '',
-    imgs: Array.isArray(data.imgs) ? data.imgs : (data.img ? [data.img] : []),
-    ligaLabel: data.competicao?.trim() || ligaLabels[data.liga] || 'OUTROS',
-  }));
-  catalogProducts = remoteProducts;
+document.addEventListener('catalog:products', event => {
+  catalogProducts = CatalogSearch.order(event.detail.map(prepareProduct));
   renderFacets();
   currentPage = 1;
   renderFeaturedTeams();
@@ -288,7 +90,7 @@ function updateSectionsVisibility(liga) {
   const about = document.querySelector('.quem-somos');
   const tagline = document.querySelector('.tagline-reveal');
   const notice = document.querySelector('.wpp-notice');
-  if (featured) featured.hidden = !showIntro;
+  if (featured) featured.hidden = !showIntro || !document.getElementById('featuredTeams').childElementCount;
   if (about) about.hidden = liga !== 'todos' || Boolean(currentTeam);
   if (tagline) tagline.hidden = liga !== 'todos' || Boolean(currentTeam);
   if (notice) notice.hidden = liga !== 'todos' || Boolean(currentTeam);
@@ -317,12 +119,14 @@ function updateCatalogTitle(liga) {
 ══════════════════════ */
 function getFiltered() {
   const matches = CatalogSearch.filter(catalogProducts, { section: currentFilter, search: currentSearch, team: currentTeam, facets: facetFilters });
-  return CatalogSearch.order(matches, document.getElementById('catalogOrder').value);
+  return matches;
 }
 
 function renderFacets() {
   const products = CatalogSearch.filter(catalogProducts, { section: currentFilter });
   const options = CatalogSearch.facets(products, Object.keys(facetLabels));
+  options.liga = [...new Set([...LIGAS_COM_ABA, ...options.liga, 'outros'])];
+  options.retro = ['Retrô'];
   document.getElementById('catalogFacets').innerHTML = Object.entries(facetLabels)
     .filter(([field]) => options[field].length)
     .map(([field, label]) => `<label class="catalog-field">${label}
@@ -357,6 +161,11 @@ function clearCatalogFilters() {
 function syncFilterButtons() {
   document.querySelectorAll('[data-filter]').forEach(button => {
     const active = button.dataset.filter === currentFilter;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+  document.querySelectorAll('[data-league]').forEach(button => {
+    const active = button.dataset.league === facetFilters.liga;
     button.classList.toggle('active', active);
     button.setAttribute('aria-pressed', String(active));
   });
@@ -415,15 +224,16 @@ function renderFeaturedTeams() {
   if (!container) return;
 
   const featuredProducts = catalogProducts.filter(product =>
-    product.liga !== 'selecoes' && TIME_DESTAQUE_NORMALIZADO.has(normalizarNome(product.time))
+    CatalogSearch.section(product) === 'clubes' && TIME_DESTAQUE_NORMALIZADO.has(normalizarNome(product.timeSelecao))
   );
-  const teams = [...new Map(featuredProducts.map(product => [normalizarNome(product.time), product.time])).values()];
+  const teams = [...new Map(featuredProducts.map(product => [normalizarNome(product.timeSelecao), product.timeSelecao])).values()];
 
   container.innerHTML = teams.map(team => `
     <button class="team-chip" type="button" data-team="${escapeHtml(team)}" aria-pressed="false">
       ${escapeHtml(team)}
     </button>`).join('');
 
+  updateSectionsVisibility(currentFilter);
   container.querySelectorAll('[data-team]').forEach(button => {
     button.addEventListener('click', () => setTeamFilter(button.dataset.team));
   });
@@ -459,37 +269,21 @@ function renderGrid() {
     return;
   }
 
-  grid.innerHTML = list.map(p => {
-    const soldOut = isProductSoldOut(p);
-    const statusClass = soldOut ? 'status-sold-out' : '';
-    return `
-      <article class="card" data-product-id="${escapeHtml(p.id)}" tabindex="0" role="button" aria-label="Ver ${escapeHtml(p.nome)} do ${escapeHtml(p.time)}" onclick="openModal(this.dataset.productId)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();openModal(this.dataset.productId)}">
-        <div class="card-img">
-          <span class="liga-tag">${escapeHtml(p.ligaLabel)}</span>
-          <img src="${imageSource(p.img)}" alt="${escapeHtml(p.time)}: ${escapeHtml(p.nome)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PRODUCT_FALLBACK_IMG}'">
-        </div>
-        <div class="card-body">
-          <div class="card-team">${escapeHtml(p.time)}</div>
-          <div class="card-name">${escapeHtml(p.nome)}</div>
-          <span class="product-status ${statusClass}">${availabilityLabel(p)}</span>
-          <div class="card-tipo">${escapeHtml(versionLabel([p.modelo, p.versao].filter(Boolean).join(' · ')))}</div>
-          <div class="card-footer">
-            <div>
-              <div class="price-pix">${formatPrice(productPrice(p))}</div>
-              <div class="price-card">${productPrice(p) === null ? 'Consulte a loja' : 'Pix ou cartão em até 3x'}</div>
-            </div>
-            <button class="btn-wpp" type="button" ${soldOut ? 'disabled' : ''} data-buy-id="${escapeHtml(p.id)}">
-              💬 ${soldOut ? 'Esgotado' : 'Comprar'}
-            </button>
-          </div>
-        </div>
-      </article>`;
-  }).join('');
-
-  grid.querySelectorAll('[data-buy-id]').forEach(button => button.addEventListener('click', event => {
-    event.stopPropagation();
-    quickBuy(button.dataset.buyId);
-  }));
+  grid.innerHTML = list.map(p => `
+    <article class="card">
+      <button class="card-detail" type="button" data-product-id="${escapeHtml(p.codigo)}" aria-label="Ver fotos de ${escapeHtml(p.nome)}">
+        <span class="card-img">
+          <span class="liga-tag">${escapeHtml(p.ligaLabel || ligaLabels[CatalogSearch.section(p)])}</span>
+          <img src="${escapeHtml(p.capa)}" alt="${escapeHtml(p.nome)}" loading="lazy" decoding="async">
+        </span>
+        <span class="card-body">
+          <span class="card-team">${escapeHtml(p.timeSelecao)}</span>
+          <span class="card-name">${escapeHtml(p.nome)}</span>
+          <span class="card-code">${escapeHtml(p.codigo)}</span>
+        </span>
+      </button>
+      <div class="card-actions"><a class="btn-wpp" href="${escapeHtml(whatsappLink(p))}" target="_blank" rel="noopener noreferrer">Consultar no WhatsApp</a></div>
+    </article>`).join('');
   renderPagination(totalPages);
 }
 
@@ -546,230 +340,94 @@ function goPage(page) {
 /* ══════════════════════
    PÁGINA DO PRODUTO
 ══════════════════════ */
-async function openModal(id) {
-  currentProduct = catalogProducts.find(p => String(p.id) === String(id));
-  if (!currentProduct) return;
-  const request = ++detailRequest;
-  const item = currentProduct;
+function openModal(code) {
+  const p = catalogProducts.find(product => product.codigo === code);
+  if (!p) return;
+  currentProduct = p;
+  const photos = galleryPhotos(p);
   const page = document.getElementById('productPage');
-  page.classList.add('open');
-  page.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'hidden';
-  if (item.firestoreId && !item.detailsLoaded) {
-    page.innerHTML = '<div class="pp-inner"><button class="pp-close" type="button" onclick="closePage()" aria-label="Fechar detalhes">✕</button><div class="catalog-detail-loading" role="status">Carregando fotos e detalhes…</div></div>';
-    try {
-      if (typeof window.catalogLoadProduct !== 'function') throw new Error('Catálogo ainda carregando');
-      const details = await window.catalogLoadProduct(item.firestoreId);
-      if (!details) throw new Error('Produto indisponível');
-      if (request !== detailRequest) return;
-      currentProduct = prepareProduct({ ...item, ...details, id: item.id, firestoreId: item.firestoreId, detailsLoaded: true });
-      const index = catalogProducts.findIndex(p => p.id === item.id);
-      if (index >= 0) catalogProducts[index] = currentProduct;
-    } catch {
-      if (request !== detailRequest) return;
-      page.innerHTML = '<div class="pp-inner"><button class="pp-close" type="button" onclick="closePage()" aria-label="Fechar detalhes">✕</button><div class="catalog-detail-error" role="alert"><p>Não foi possível carregar esta galeria.</p><button class="catalog-clear" id="retryDetails" type="button">Tentar novamente</button></div></div>';
-      document.getElementById('retryDetails').addEventListener('click', () => openModal(item.id));
-      return;
-    }
-  }
-  selectedSize = '';
-  galleryIndex = 0;
-
-  const p = currentProduct;
-  const photos = productGallery(p);
-  const imgs = photos.map(photo => photo.url);
-  const sizesForProduct = productSizes(p);
-  const soldOut = isProductSoldOut(p);
-
   page.innerHTML = `
     <div class="pp-inner">
-
-      <button class="pp-close" type="button" onclick="closePage()" aria-label="Fechar detalhes">✕</button>
-
-      <!-- GALERIA -->
+      <button class="pp-close" type="button" onclick="closePage()" aria-label="Fechar detalhes" autofocus>✕</button>
       <div class="pp-gallery">
-        <div class="pp-gallery-main" id="ppMain">
-          <img id="ppMainImg" src="${imageSource(imgs[0])}" alt="${escapeHtml(photos[0]?.legenda || p.nome)}" onclick="zoomImg(this)" onerror="this.onerror=null;this.src='${PRODUCT_FALLBACK_IMG}'">
-          <div class="pp-zoom-hint">Ampliar imagem</div>
-        </div>
-        <p id="ppCaption" class="pp-caption" aria-live="polite">${escapeHtml(photos[0]?.legenda)}</p>
-        ${imgs.length > 1 ? `
-        <div class="pp-thumbs" id="ppThumbs">
-          ${imgs.map((src, i) => `
-            <button class="pp-thumb ${i === 0 ? 'active' : ''}" type="button" onclick="setGalleryImg(${i})" aria-label="Ver imagem ${i + 1}">
-              <img src="${imageSource(src)}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PRODUCT_FALLBACK_IMG}'">
-            </button>`).join('')}
-        </div>` : ''}
+        <button class="pp-gallery-main" type="button" onclick="zoomImg(document.getElementById('ppMainImg'))" aria-label="Ampliar imagem">
+          <img id="ppMainImg" src="${escapeHtml(photos[0])}" alt="${escapeHtml(p.nome)}">
+          <span class="pp-zoom-hint">Ampliar imagem</span>
+        </button>
+        ${photos.length > 1 ? `<div class="pp-thumbs">${photos.map((src, i) => `
+          <button class="pp-thumb ${i === 0 ? 'active' : ''}" type="button" onclick="setGalleryImg(${i})" aria-label="Ver imagem ${i + 1}" aria-pressed="${i === 0}">
+            <img src="${escapeHtml(src)}" alt="" loading="lazy">
+          </button>`).join('')}</div>` : ''}
       </div>
-
-      <!-- INFOS -->
       <div class="pp-info">
-        <div class="pp-liga">${escapeHtml(p.ligaLabel)}</div>
-        <div class="pp-team">${escapeHtml(p.time)}</div>
-        <h1 class="pp-title">${escapeHtml(p.nome)}</h1>
-        <div class="pp-tipo">${escapeHtml(versionLabel([p.modelo, p.versao].filter(Boolean).join(' · ')))}</div>
-        <p class="pp-descr">${escapeHtml(p.descricao || 'Consulte pelo WhatsApp os tamanhos, o prazo e os detalhes deste modelo.')}</p>
-        <span class="product-status ${soldOut ? 'status-sold-out' : ''}">${availabilityLabel(p)}</span>
-
-        <!-- PREÇOS -->
-        <div class="pp-prices">
-          <div class="pp-price-row">
-            <span class="pp-price-label">${productPrice(p) === null ? 'Valor a confirmar' : 'Pix ou cartão em até 3x'}</span>
-            <span class="pp-price-val green">${formatPrice(productPrice(p))}</span>
-          </div>
-        </div>
-
-        <!-- TAMANHOS -->
-        ${sizesForProduct.length ? `
-          <div class="pp-size-label">Tamanhos cadastrados</div>
-          <div class="pp-sizes">
-            ${sizesForProduct.map(size => `
-              <button class="pp-size-btn" type="button" data-size="${escapeHtml(size.nome)}" ${size.status === 'esgotado' ? 'disabled aria-label="' + escapeHtml(size.nome) + ', esgotado"' : ''}>
-                ${escapeHtml(size.nome)}
-              </button>`).join('')}
-          </div>` : `
-          <div class="pp-size-label">Tamanho</div>
-          <p class="pp-size-note">Confirme os tamanhos disponíveis pelo WhatsApp.</p>`}
-
-        <!-- CAMPO DE NOME -->
-        <div class="pp-name-wrap">
-          <input type="text" id="ppName" class="pp-name-input" autocomplete="name"
-            placeholder="Seu nome (opcional)" oninput="updatePageWppBtn()">
-        </div>
-
-        <!-- BOTÕES -->
+        <div class="pp-liga">${escapeHtml(ligaLabels[CatalogSearch.section(p)])}</div>
+        <h2 class="pp-title">${escapeHtml(p.nome)}</h2>
+        <p class="pp-tipo">${escapeHtml([p.timeSelecao, p.ligaLabel, p.temporada, p.versao].filter(Boolean).join(' · '))}</p>
+        <p class="pp-descr">${escapeHtml(p.legenda)}</p>
+        <p class="pp-caption">Código ${escapeHtml(p.codigo)}</p>
         <div class="pp-actions">
-          <button class="pp-cart-btn" type="button" onclick="handleAddToCart()" ${soldOut ? 'disabled' : ''}>
-            🛒 Adicionar ao carrinho
-          </button>
-          <a class="pp-wpp-btn" id="ppWppBtn" href="https://wa.me/${WPP}" target="_blank" rel="noopener noreferrer" ${soldOut ? 'aria-disabled="true"' : ''}>
-            💬 ${soldOut ? 'Produto esgotado' : 'Consultar pelo WhatsApp'}
-          </a>
+          <a class="pp-wpp-btn" href="${escapeHtml(whatsappLink(p))}" target="_blank" rel="noopener noreferrer">Consultar no WhatsApp</a>
         </div>
-
-        <!-- VOLTAR -->
-        <button class="pp-back-btn" onclick="closePage()">← Voltar ao catálogo</button>
+        <button type="button" class="pp-back-btn" onclick="closePage()">← Voltar ao catálogo</button>
       </div>
-
     </div>
-
-    <!-- ZOOM -->
-    <div class="pp-zoom-overlay" id="ppZoom" onclick="closeZoom()">
-      <img id="ppZoomImg" src="" alt="">
-    </div>
-  `;
-
-  updatePageWppBtn();
+    <button class="pp-zoom-overlay" id="ppZoom" type="button" aria-label="Fechar ampliação" onclick="closeZoom()">
+      <img id="ppZoomImg" alt="">
+    </button>`;
   page.classList.add('open');
-  page.setAttribute('aria-hidden', 'false');
+  page.showModal();
+  page.scrollTop = 0;
   document.body.style.overflow = 'hidden';
-  page.querySelectorAll('[data-size]').forEach(button => {
-    button.addEventListener('click', () => selectPageSize(button.dataset.size, button));
-  });
 }
 
-function handleAddToCart() {
-  addToCart(currentProduct, selectedSize);
+function galleryPhotos(product) {
+  return [...new Set([product.capa, ...product.galeria])];
 }
 
-function productGallery(product) {
-  return product.galeria?.length ? product.galeria : (product.imgs || [product.img]).filter(Boolean).map(url => ({ url, legenda: '' }));
-}
-
-function setGalleryImg(i) {
-  galleryIndex = i;
-  const photo = productGallery(currentProduct)[i];
+function setGalleryImg(index) {
+  const photo = galleryPhotos(currentProduct)[index];
   if (!photo) return;
   const main = document.getElementById('ppMainImg');
-  main.src = photo.url;
-  main.alt = photo.legenda || currentProduct.nome;
-  document.getElementById('ppCaption').textContent = photo.legenda || '';
-  document.querySelectorAll('.pp-thumb').forEach((t, idx) => t.classList.toggle('active', idx === i));
-}
-
-function selectPageSize(s, btn) {
-  selectedSize = s;
-  document.querySelectorAll('.pp-size-btn').forEach(b => b.classList.remove('selected'));
-  btn.classList.add('selected');
-  updatePageWppBtn();
-}
-
-function updatePageWppBtn() {
-  const p    = currentProduct;
-  if (!p) return;
-  const nome = document.getElementById('ppName')?.value.trim() || '';
-  const saudacao = nome ? `Olá, meu nome é *${nome}*!` : 'Olá!';
-  const msg = encodeURIComponent(
-    `${saudacao} Tenho interesse na seguinte camisa:\n\n` +
-    `👕 *${p.time} - ${p.nome}*\n` +
-    `📏 Tamanho: ${selectedSize || 'A confirmar'}\n` +
-    `💰 Preço: ${formatPrice(productPrice(p))}\n` +
-    `Disponibilidade: ${availabilityLabel(p)}\n\n` +
-    `Poderia me passar mais informações?`
-  );
-  const btn = document.getElementById('ppWppBtn');
-  if (!btn) return;
-  if (isProductSoldOut(p)) {
-    btn.removeAttribute('href');
-    btn.setAttribute('aria-disabled', 'true');
-    btn.setAttribute('tabindex', '-1');
-    return;
-  }
-  btn.href = `https://wa.me/${WPP}?text=${msg}`;
-  btn.removeAttribute('aria-disabled');
-  btn.removeAttribute('tabindex');
+  main.src = photo;
+  main.alt = currentProduct.nome + ', imagem ' + (index + 1);
+  document.querySelectorAll('.pp-thumb').forEach((button, i) => {
+    button.classList.toggle('active', i === index);
+    button.setAttribute('aria-pressed', String(i === index));
+  });
 }
 
 function zoomImg(img) {
   const zoom = document.getElementById('ppZoom');
   document.getElementById('ppZoomImg').src = img.src;
   zoom.classList.add('open');
+  zoom.focus();
 }
 function closeZoom() {
   document.getElementById('ppZoom')?.classList.remove('open');
+  document.querySelector('.pp-gallery-main')?.focus();
 }
 
 function closePage() {
-  detailRequest++;
   const page = document.getElementById('productPage');
+  page.close();
   page.classList.remove('open');
-  page.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
 }
 
-function quickBuy(id) {
-  const p   = catalogProducts.find(x => String(x.id) === String(id));
-  if (!p || isProductSoldOut(p)) return;
-  const msg = encodeURIComponent(
-    `Olá! Tenho interesse na seguinte camisa:\n\n` +
-    `👕 *${p.time} - ${p.nome}*\n` +
-    `📏 Tamanho: A confirmar\n` +
-    `💰 Preço: ${formatPrice(productPrice(p))}\n` +
-    `Disponibilidade: ${availabilityLabel(p)}\n\n` +
-    `Poderia me passar mais informações?`
-  );
-  window.open(`https://wa.me/${WPP}?text=${msg}`, '_blank');
-}
-
-function closeModal(e) {
-  if (e.target === document.getElementById('modal')) closePage();
-}
-function closeModalBtn() { closePage(); }
-
-/* ══════════════════════
-   TECLADO
-══════════════════════ */
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') {
-    if (document.body.classList.contains('catalog-filters-open')) toggleFilters(false);
-    else { closeZoom(); closePage(); closeCart(); }
-  }
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && document.body.classList.contains('catalog-filters-open')) toggleFilters(false);
 });
 
-/* ══════════════════════
-   INIT
-══════════════════════ */
 function initializeStorefront() {
+  document.getElementById('productPage').addEventListener('cancel', event => {
+    event.preventDefault();
+    if (document.getElementById('ppZoom')?.classList.contains('open')) closeZoom();
+    else closePage();
+  });
+  document.getElementById('grid').addEventListener('click', event => {
+    const button = event.target.closest('[data-product-id]');
+    if (button) openModal(button.dataset.productId);
+  });
   window.matchMedia?.('(max-width: 900px)').addEventListener('change', event => {
     if (!event.matches && document.body.classList.contains('catalog-filters-open')) toggleFilters(false);
   });
@@ -787,10 +445,23 @@ function initializeStorefront() {
   document.getElementById('catalogFacets').addEventListener('change', event => {
     if (!event.target.dataset.facet) return;
     facetFilters[event.target.dataset.facet] = event.target.value;
+    syncFilterButtons();
     currentPage = 1;
     renderGrid();
   });
-  document.getElementById('catalogOrder').addEventListener('change', () => { currentPage = 1; renderGrid(); });
+  document.querySelectorAll('[data-league]').forEach(button => {
+    button.addEventListener('click', () => {
+      facetFilters = { liga: button.dataset.league };
+      currentTeam = '';
+      currentPage = 1;
+      renderFacets();
+      syncFilterButtons();
+      updateCatalogTitle(currentFilter);
+      updateHeroBg(button.dataset.league);
+      renderGrid();
+      document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
   document.querySelectorAll('[data-filter]').forEach(button => {
     button.addEventListener('click', () => setFilter(button.dataset.filter));
   });
@@ -798,9 +469,9 @@ function initializeStorefront() {
     const menu = document.getElementById('leagueShortcuts');
     const isOpen = menu.classList.toggle('is-open');
     event.currentTarget.setAttribute('aria-expanded', String(isOpen));
-    event.currentTarget.setAttribute('aria-label', isOpen ? 'Fechar categorias' : 'Abrir categorias');
+    event.currentTarget.setAttribute('aria-label', isOpen ? 'Fechar ligas' : 'Abrir ligas');
   });
-  document.getElementById('leagueShortcuts')?.querySelectorAll('[data-filter]').forEach(button => {
+  document.getElementById('leagueShortcuts')?.querySelectorAll('[data-league]').forEach(button => {
     button.addEventListener('click', () => {
       document.getElementById('leagueShortcuts').classList.remove('is-open');
       document.getElementById('mobileMenuToggle')?.setAttribute('aria-expanded', 'false');
@@ -813,7 +484,6 @@ function initializeStorefront() {
   renderFeaturedTeams();
   initTaglineReveal();
   renderGrid();
-  renderCart();
   document.getElementById('copyrightYear').textContent = String(new Date().getFullYear());
 }
 

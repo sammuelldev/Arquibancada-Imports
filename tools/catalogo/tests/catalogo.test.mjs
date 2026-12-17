@@ -22,36 +22,18 @@ const source = {
   localOnly: true,
 };
 
-function productAsSourceRecord(product) {
-  return {
-    externalId: String(product.id),
-    team: product.time,
-    entityKind: product.categoria === 'selecao' ? 'national_team' : 'club',
-    league: product.liga,
-    country: product.pais,
-    season: product.temporada,
-    version: product.versao,
-    name: product.nome,
-    image: product.img,
-  };
+function fixtureRecord(index) {
+  return { externalId: String(index), team: 'Palmeiras', entityKind: 'club', league: 'brasileirao',
+    season: '2024/25', version: 'Home', name: 'Camisa de teste ' + index };
 }
 
-test('os 20 produtos atuais são lidos sem alteração e suas imagens existem', async () => {
+test('a fonte pública contém fichas locais com códigos únicos e imagens existentes', async () => {
   const products = await loadCurrentProducts(root);
-  const report = await auditCurrentCatalog(root, taxonomy);
-  assert.equal(products.length, 20);
-  assert.equal(report.productCount, 20);
+  const report = await auditCurrentCatalog(root);
+  assert.ok(products.length > 0);
+  assert.equal(report.productCount, products.length);
+  assert.equal(new Set(products.map(product => product.codigo)).size, products.length);
   assert.equal(report.missingImageCount, 0);
-  assert.deepEqual(report.categoryCounts, {
-    brasileirao: 4,
-    laliga: 4,
-    premier: 3,
-    bundesliga: 2,
-    selecoes: 7,
-  });
-  assert.equal(report.retroCount, 2);
-  const referenceCandidates = products.map(product => normalizeCandidate(productAsSourceRecord(product), { source, taxonomy }));
-  assert.equal(findDuplicatePairs(referenceCandidates).length, 0);
 });
 
 test('normaliza nomes em português e aliases comuns de clubes e seleções', () => {
@@ -95,28 +77,28 @@ test('clubes de ligas sem aba própria vão para Outros e ficam revisáveis quan
 });
 
 test('duplicidade exata é reconhecida, mas temporadas e versões distintas não são fundidas', async () => {
-  const product = (await loadCurrentProducts(root))[0];
-  const first = normalizeCandidate(productAsSourceRecord(product), { source, taxonomy });
-  const sameExternalItem = normalizeCandidate(productAsSourceRecord(product), { source, taxonomy });
-  const differentVersion = normalizeCandidate({ ...productAsSourceRecord(product), externalId: 'alt-2', version: 'Away', name: 'Camisa Fora' }, { source, taxonomy });
-  const differentSeason = normalizeCandidate({ ...productAsSourceRecord(product), externalId: 'alt-3', season: '2023/24' }, { source, taxonomy });
+  const product = fixtureRecord(1);
+  const first = normalizeCandidate(product, { source, taxonomy });
+  const sameExternalItem = normalizeCandidate(product, { source, taxonomy });
+  const differentVersion = normalizeCandidate({ ...product, externalId: 'alt-2', version: 'Away', name: 'Camisa Fora' }, { source, taxonomy });
+  const differentSeason = normalizeCandidate({ ...product, externalId: 'alt-3', season: '2023/24' }, { source, taxonomy });
 
   assert.equal(compareCandidates(first, sameExternalItem).kind, 'same_record');
-  const sameSkuDifferentTitle = normalizeCandidate({ ...productAsSourceRecord(product), name: 'Palmeiras home official shirt' }, { source, taxonomy });
+  const sameSkuDifferentTitle = normalizeCandidate({ ...product, name: 'Palmeiras home official shirt' }, { source, taxonomy });
   assert.equal(compareCandidates(first, sameSkuDifferentTitle).kind, 'same_record');
   assert.equal(compareCandidates(first, differentVersion).kind, 'distinct');
   assert.equal(compareCandidates(first, differentSeason).kind, 'distinct');
 
-  const mirror = normalizeCandidate({ ...productAsSourceRecord(product), externalId: 'second-supplier-id' }, {
+  const mirror = normalizeCandidate({ ...product, externalId: 'second-supplier-id' }, {
     source: { ...source, id: 'authorized-future-feed' }, taxonomy,
   });
   assert.equal(compareCandidates(first, mirror).kind, 'possible_duplicate');
   assert.equal(findDuplicatePairs([first, mirror]).length, 1);
 
-  const urlFirst = normalizeCandidate({ ...productAsSourceRecord(product), productUrl: 'https://supplier.example/product/42' }, {
+  const urlFirst = normalizeCandidate({ ...product, productUrl: 'https://supplier.example/product/42' }, {
     source: { ...source, id: 'supplier-one' }, taxonomy,
   });
-  const urlMirror = normalizeCandidate({ ...productAsSourceRecord(product), externalId: 'other-sku', productUrl: 'https://supplier.example/product/42?utm_source=mail' }, {
+  const urlMirror = normalizeCandidate({ ...product, externalId: 'other-sku', productUrl: 'https://supplier.example/product/42?utm_source=mail' }, {
     source: { ...source, id: 'supplier-two' }, taxonomy,
   });
   assert.equal(compareCandidates(urlFirst, urlMirror).kind, 'duplicate');
@@ -201,7 +183,7 @@ test('rascunho de importação preserva preço e disponibilidade da loja e recus
 test('exportação em lote não permite apontar para o catálogo público', async () => {
   const { exportBatchDrafts } = await import('../lib/batch-import.mjs');
   await assert.rejects(
-    () => exportBatchDrafts([], { filename: path.join(root, 'produtos.js') }),
+    () => exportBatchDrafts([], { filename: path.join(root, 'catalogo.json') }),
     /data\/catalogo-local/i,
   );
 });
@@ -292,7 +274,7 @@ test('fila de revisão permite corrigir candidato, imagem e duplicado sem mescla
 });
 
 test('paginação local pode pausar e retomar sem perder produtos nem criar duplicatas', async () => {
-  const products = await loadCurrentProducts(root);
+  const products = Array.from({ length: 20 }, (_, index) => fixtureRecord(index));
   const tempDir = await mkdtemp(path.join(os.tmpdir(), 'arquibancada-catalog-'));
   try {
     const store = await new JsonCatalogStore(path.join(tempDir, 'state.json')).open();
@@ -300,7 +282,7 @@ test('paginação local pode pausar e retomar sem perder produtos nem criar dupl
       ...source,
       async fetchPage({ cursor }) {
         const offset = cursor == null ? 0 : Number(cursor);
-        const items = products.slice(offset, offset + 5).map(productAsSourceRecord);
+        const items = products.slice(offset, offset + 5);
         const next = offset + items.length;
         return { items, nextCursor: next >= products.length ? null : String(next), pageUrl: `local://catalog/${offset}` };
       },

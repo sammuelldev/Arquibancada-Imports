@@ -4,22 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arquibancada Store | Camisas de futebol</title>
-  <meta name="description" content="Camisas dos maiores clubes do mundo. Qualidade premium, atendimento via WhatsApp e pagamento no Pix com desconto.">
+  <meta name="description" content="Catálogo de camisas de futebol da Arquibancada Store. Veja os modelos e consulte a loja pelo WhatsApp.">
   <meta name="robots" content="index, follow">
   <meta property="og:title" content="Arquibancada Store | Camisas de futebol">
-  <meta property="og:description" content="Camisas dos maiores clubes do mundo. Qualidade premium, atendimento via WhatsApp e Pix com desconto.">
+  <meta property="og:description" content="Camisas de clubes, seleções e modelos femininos. Atendimento pelo WhatsApp.">
   <meta property="og:image" content="hero-bg.jpg">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap">
-  <script type="importmap">
-    {"imports": {
-      "firebase/app": "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js",
-      "firebase/firestore/lite": "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore-lite.js"
-    }}
-  </script>
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Pular para o conteúdo</a>
@@ -29,32 +23,28 @@
     <a href="#inicio" class="logo-img-wrap" aria-label="Arquibancada Store, início">
       <img src="logo.png" alt="Arquibancada Store" class="nav-logo">
     </a>
-    <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-expanded="false" aria-controls="leagueShortcuts" aria-label="Abrir categorias">
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-expanded="false" aria-controls="leagueShortcuts" aria-label="Abrir ligas">
       <span class="menu-icon" aria-hidden="true">☰</span>
-      <span class="menu-toggle-label">Categorias</span>
+      <span class="menu-toggle-label">Ligas</span>
     </button>
     <div class="nav-links" id="leagueShortcuts">
-      <button class="league-link nav-femininas" type="button" data-filter="femininas" aria-pressed="false">Femininas</button>
-      <button type="button" class="league-link" data-filter="brasileirao" aria-label="Brasileirão" aria-pressed="false" title="Brasileirão">
+      <button type="button" class="league-link" data-league="brasileirao" aria-label="Brasileirão" aria-pressed="false" title="Brasileirão">
         <img src="icon-brasileirao.png" alt="Brasileirão" class="liga-icon">
       </button>
-      <button type="button" class="league-link" data-filter="laliga" aria-label="La Liga" aria-pressed="false" title="La Liga">
+      <button type="button" class="league-link" data-league="laliga" aria-label="La Liga" aria-pressed="false" title="La Liga">
         <img src="icon-laliga.png" alt="La Liga" class="liga-icon">
       </button>
-      <button type="button" class="league-link" data-filter="premier" aria-label="Premier League" aria-pressed="false" title="Premier League">
+      <button type="button" class="league-link" data-league="premier" aria-label="Premier League" aria-pressed="false" title="Premier League">
         <img src="icon-premier.png" alt="Premier League" class="liga-icon">
       </button>
-      <button type="button" class="league-link" data-filter="bundesliga" aria-label="Bundesliga" aria-pressed="false" title="Bundesliga">
+      <button type="button" class="league-link" data-league="bundesliga" aria-label="Bundesliga" aria-pressed="false" title="Bundesliga">
         <img src="icon-bundesliga.png" alt="Bundesliga" class="liga-icon">
       </button>
-      <button type="button" class="league-link" data-filter="seriea" aria-label="Serie A" aria-pressed="false" title="Serie A">
+      <button type="button" class="league-link" data-league="seriea" aria-label="Serie A" aria-pressed="false" title="Serie A">
         <img src="icon-seriea.png" alt="Série A" class="liga-icon">
       </button>
-      <button type="button" class="league-link" data-filter="ligue1" aria-label="Ligue 1" aria-pressed="false" title="Ligue 1">
+      <button type="button" class="league-link" data-league="ligue1" aria-label="Ligue 1" aria-pressed="false" title="Ligue 1">
         <img src="icon-ligue1.png" alt="Ligue 1" class="liga-icon">
-      </button>
-      <button type="button" class="league-link" data-filter="selecoes" aria-label="Seleções" aria-pressed="false" title="Seleções">
-        <img src="icon-selecoes.png" alt="Seleções" class="liga-icon">
       </button>
     </div>
     <div class="nav-right">
@@ -63,10 +53,6 @@
         <label class="sr-only" for="searchInput">Buscar time ou camisa</label>
         <input type="search" placeholder="Buscar time ou camisa" id="searchInput" oninput="filterProducts()">
       </div>
-      <button class="nav-cart-btn" type="button" onclick="openCart()" aria-label="Abrir carrinho">
-        🛒
-        <span class="cart-badge" id="cartBadge" style="display:none">0</span>
-      </button>
     </div>
   </nav>
 
@@ -80,43 +66,15 @@
       <h1 id="heroTitle">Vista a camisa<br>do seu time.</h1>
       <p>Clubes brasileiros e internacionais, seleções e modelos retrô. Escolha sua próxima camisa e fale com a loja pelo WhatsApp.</p>
       <a class="hero-cta" href="#catalogo">Ver camisas</a>
-      <div class="hero-badges">
-        <span class="badge">Pix ou cartão em até 3x</span>
-      </div>
     </div>
   </section>
 
   <!-- FILTER BAR -->
-  <nav class="filter-bar" aria-label="Filtrar catálogo por competição">
-    <button class="filter-btn active" type="button" data-filter="todos" aria-pressed="true">
-      <span>Todos</span>
-    </button>
-    <button class="filter-btn filter-text-btn" type="button" data-filter="femininas" aria-pressed="false">Femininas</button>
-    <button class="filter-btn" type="button" data-filter="brasileirao" aria-label="Brasileirão" aria-pressed="false" title="Brasileirão">
-      <img src="icon-brasileirao.png" alt="Brasileirão" class="filter-icon">
-    </button>
-    <button class="filter-btn" type="button" data-filter="laliga" aria-label="La Liga" aria-pressed="false" title="La Liga">
-      <img src="icon-laliga.png" alt="La Liga" class="filter-icon">
-    </button>
-    <button class="filter-btn" type="button" data-filter="premier" aria-label="Premier League" aria-pressed="false" title="Premier League">
-      <img src="icon-premier.png" alt="Premier League" class="filter-icon">
-    </button>
-    <button class="filter-btn" type="button" data-filter="bundesliga" aria-label="Bundesliga" aria-pressed="false" title="Bundesliga">
-      <img src="icon-bundesliga.png" alt="Bundesliga" class="filter-icon">
-    </button>
-    <button class="filter-btn" type="button" data-filter="seriea" aria-label="Serie A" aria-pressed="false" title="Serie A">
-      <img src="icon-seriea.png" alt="Série A" class="filter-icon">
-    </button>
-    <button class="filter-btn" type="button" data-filter="ligue1" aria-label="Ligue 1" aria-pressed="false" title="Ligue 1">
-      <img src="icon-ligue1.png" alt="Ligue 1" class="filter-icon">
-    </button>
-    <button class="filter-btn" type="button" data-filter="selecoes" aria-label="Seleções" aria-pressed="false" title="Seleções">
-      <img src="icon-selecoes.png" alt="Seleções" class="filter-icon">
-    </button>
-    <button class="filter-btn filter-text-btn" type="button" data-filter="kits_treino" aria-pressed="false">Kits de treino</button>
-    <button class="filter-btn filter-text-btn" type="button" data-filter="kits_camisa_calcao" aria-pressed="false">Kits de camisa e calção</button>
-    <button class="filter-btn filter-text-btn" type="button" data-filter="retro" aria-pressed="false">Retrô</button>
-    <button class="filter-btn filter-text-btn" type="button" data-filter="outros" aria-pressed="false">Outros</button>
+  <nav class="filter-bar" aria-label="Seções do catálogo">
+    <button class="filter-btn active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+    <button class="filter-btn" type="button" data-filter="clubes" aria-pressed="false">Clubes</button>
+    <button class="filter-btn" type="button" data-filter="selecoes" aria-pressed="false">Seleções</button>
+    <button class="filter-btn" type="button" data-filter="femininas" aria-pressed="false">Femininas</button>
   </nav>
 
   <!-- AVISO WHATSAPP -->
@@ -128,10 +86,6 @@
       <div class="wpp-notice-center">
       <div class="wpp-notice-title">Pedidos pelo WhatsApp</div>
         <div class="wpp-notice-text">Escolha a camisa e confirme com a loja o tamanho e a disponibilidade antes de fechar o pedido.</div>
-        <div class="wpp-notice-tags">
-          <span>💬 Atendimento direto</span>
-          <span>Cartão em até 3x</span>
-        </div>
       </div>
       <a class="wpp-notice-btn" href="https://wa.me/5581998628808" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
     </div>
@@ -182,13 +136,6 @@
           <input type="search" id="catalogSearch" placeholder="Time, temporada ou código" oninput="filterProducts(this.value)">
         </label>
         <div id="catalogFacets"></div>
-        <label class="catalog-field">Ordenar por
-          <select id="catalogOrder">
-            <option value="nome">Nome (A–Z)</option>
-            <option value="menor">Menor preço</option>
-            <option value="maior">Maior preço</option>
-          </select>
-        </label>
         <button type="button" class="catalog-clear" onclick="clearCatalogFilters()">Limpar filtros</button>
       </aside>
       <div class="catalog-results">
@@ -218,36 +165,8 @@
     </svg>
   </a>
 
-  <!-- TOAST -->
-  <div class="cart-toast" id="cartToast"></div>
-
-  <!-- CARRINHO -->
-  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()" aria-hidden="true"></div>
-  <section class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
-    <div class="cart-header">
-      <h2 class="cart-title" id="cartTitle">🛒 Carrinho</h2>
-      <button class="cart-close" type="button" onclick="closeCart()" aria-label="Fechar carrinho">✕</button>
-    </div>
-    <div class="cart-items" id="cartItems">
-      <div class="cart-empty">
-        <div class="cart-empty-icon">🛒</div>
-        <div>Seu carrinho está vazio</div>
-      </div>
-    </div>
-    <div class="cart-footer">
-      <div class="cart-total-row">
-        <span>Total do pedido</span>
-        <span class="cart-total" id="cartTotal">R$ 0,00</span>
-      </div>
-      <p class="cart-subtotal-note" id="cartSubtotalNote" hidden></p>
-      <button class="cart-checkout-btn" onclick="checkoutCart()">
-        💬 Finalizar pelo WhatsApp
-      </button>
-    </div>
-  </section>
-
   <!-- PÁGINA DO PRODUTO -->
-  <div class="product-page" id="productPage" role="dialog" aria-modal="true" aria-label="Detalhes do produto" aria-hidden="true"></div>
+  <dialog class="product-page" id="productPage" aria-label="Detalhes do produto"></dialog>
 
   <script src="catalogo-config.js"></script>
   <script src="catalog-search.js"></script>

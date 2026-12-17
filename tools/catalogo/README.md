@@ -1,11 +1,11 @@
 # Ferramentas locais do catálogo
 
-O catálogo feminino da Rainha JIN, o formato da exportação autorizada e os comandos de teste e retomada estão em [FEMININAS.md](FEMININAS.md). As ferramentas de compatibilidade abaixo auditam o acervo histórico de 20 produtos fora da vitrine.
+O catálogo feminino da Rainha JIN, o formato da exportação autorizada e os comandos de teste e retomada estão em [FEMININAS.md](FEMININAS.md). A vitrine lê as fichas de `catalogo.json` e as fotos locais referenciadas em `img/catalogo/`.
 
 ## Comandos
 
 - `npm run catalog:check` faz auditoria somente de leitura dos produtos e dos caminhos das imagens locais.
-- `npm run catalog:test` executa testes offline, inclusive paginação pausada/retomada sobre os 20 produtos da loja.
+- `npm run catalog:test` executa testes offline, inclusive paginação pausada/retomada com dados sintéticos isolados.
 
 O arquivo de estado só é criado quando um coletor é executado explicitamente. O caminho padrão é `data/catalogo-local/state.json`, ignorado pelo Git porque pode conter dados importados de fornecedores.
 

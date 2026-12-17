@@ -4,6 +4,7 @@
  */
 const CATEGORIAS_CATALOGO = [
   { id: 'todos', label: 'Todos os produtos' },
+  { id: 'clubes', label: 'Clubes' },
   { id: 'femininas', label: 'Femininas' },
   { id: 'brasileirao', label: 'Brasileirão', icon: 'icon-brasileirao.png' },
   { id: 'laliga', label: 'La Liga', icon: 'icon-laliga.png' },

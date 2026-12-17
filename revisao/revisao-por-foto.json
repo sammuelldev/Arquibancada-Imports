@@ -1,0 +1,826 @@
+{
+  "4811cae23e2815c3c21a07cfcf78c33854806605100b181951c340dddc484979": {
+    "f442b2fb6bee1be751281dc57e29f02134c2029c906cbd8545888819fffb7187": {
+      "origem": "camisas femininas/216983454/010.jpg",
+      "numero": 10,
+      "motivo": "Regata amarela de basquete com Dončić 77 nas costas; não pertence à camisa listrada do Paysandu."
+    }
+  },
+  "b053c65cd177c904745b9af9821a33ec92167b4801eddb866d069b10bb2d0919": {
+    "b215233298a796b5f16cd42036b78b6f4623f6efeb1cf79af7d4cd317fed3b9d": {
+      "origem": "camisas femininas/216983574/001.jpeg",
+      "numero": 1,
+      "motivo": "Camisa personalizada Cristiane 11 em pessoa, enquanto a referência no cabide tem costas sem nome ou número."
+    },
+    "43375e186ab8c735046a23600a4bdb430a607882796ef8516425d42b375825a7": {
+      "origem": "camisas femininas/216983574/002.jpg",
+      "numero": 2,
+      "motivo": "Captura de rede social de camisa personalizada Cristiane 11, diferente das costas sem numeração mostradas na foto 3."
+    }
+  },
+  "3afb317c5dc8bbd19d33e5610a46f11f4fd48605956077ea2f730c57d124cd09": {
+    "c40fff23302bf779252e28d3177eb9482f27770aee176011bf73de0390457ddf": {
+      "origem": "camisas femininas/216993499/004.jpg",
+      "numero": 4,
+      "motivo": "Aviso de imagem indisponível do álbum, sem fotografia de produto. Mesmo SHA-256 do aviso conferido visualmente."
+    }
+  },
+  "ddc9c8ae51abfb7dc874d549cf33836cbce6fab1a9fa220f817f31a93024d283": {
+    "c40fff23302bf779252e28d3177eb9482f27770aee176011bf73de0390457ddf": {
+      "origem": "retros antigas/216982174/003.jpg",
+      "numero": 3,
+      "motivo": "Aviso de imagem indisponível do álbum, sem fotografia de produto. Mesmo SHA-256 do aviso conferido visualmente."
+    }
+  },
+  "ea8e9ff482cbbc61ed0718efb162da99694ee7d1b7ddad3a6c0dd9dbd3c1c918": {
+    "e8fd6be3e93da684e1cadef2206add05c32fb092b0c81c88582a19d128ad95ea": {
+      "origem": "camisas femininas/216993614/002.jpg",
+      "numero": 2,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "975afbed6908c46881639f3fb64a1efdeba2bb07a1d0e7652fef99fbf557a585": {
+      "origem": "camisas femininas/216993614/003.jpg",
+      "numero": 3,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "72bb0baff96a1b89a73ed2915c8f3adf494122f648ae04113315e909a6c938ed": {
+      "origem": "camisas femininas/216993614/004.jpg",
+      "numero": 4,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "8d5706fc0f2c984228e284a930f8424c7be8488004791af73cc8c04cac53440c": {
+      "origem": "camisas femininas/216993614/005.jpg",
+      "numero": 5,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "c97d9232024edd8167101f3c14ac188d1b32995bd0c7933f8fcfa543fac30e33": {
+      "origem": "camisas femininas/216993614/006.jpg",
+      "numero": 6,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "bf826cff7857a41ad282080edb9a7f78c426b0c5f27e8c03a76014a3af9d8db8": {
+      "origem": "camisas femininas/216993614/007.jpg",
+      "numero": 7,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "88ef2cac4e6e0d5a0dd502cee1b6a054c0f89eb7a614e89b0043ee8119c11430": {
+      "origem": "camisas femininas/216993614/008.jpg",
+      "numero": 8,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "7e9cb2a62a7c79e668fce878954aebeb555daff96d3d407321a95a8267a46531": {
+      "origem": "camisas femininas/216993614/009.jpg",
+      "numero": 9,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "e4ff1b0f7248dd2de92dfd7a845ea62955d1e3f6b8336deedec50908a13e68f4": {
+      "origem": "camisas femininas/216993614/010.jpg",
+      "numero": 10,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    }
+  },
+  "e1d65f3dad8e590da4d3e94e2b5c8bb809f5e114d6245f65d4ed783afe5ef537": {
+    "e8fd6be3e93da684e1cadef2206add05c32fb092b0c81c88582a19d128ad95ea": {
+      "origem": "camisas femininas/216993646/002.jpg",
+      "numero": 2,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "975afbed6908c46881639f3fb64a1efdeba2bb07a1d0e7652fef99fbf557a585": {
+      "origem": "camisas femininas/216993646/003.jpg",
+      "numero": 3,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "72bb0baff96a1b89a73ed2915c8f3adf494122f648ae04113315e909a6c938ed": {
+      "origem": "camisas femininas/216993646/004.jpg",
+      "numero": 4,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "8d5706fc0f2c984228e284a930f8424c7be8488004791af73cc8c04cac53440c": {
+      "origem": "camisas femininas/216993646/005.jpg",
+      "numero": 5,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "c97d9232024edd8167101f3c14ac188d1b32995bd0c7933f8fcfa543fac30e33": {
+      "origem": "camisas femininas/216993646/006.jpg",
+      "numero": 6,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "bf826cff7857a41ad282080edb9a7f78c426b0c5f27e8c03a76014a3af9d8db8": {
+      "origem": "camisas femininas/216993646/007.jpg",
+      "numero": 7,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "88ef2cac4e6e0d5a0dd502cee1b6a054c0f89eb7a614e89b0043ee8119c11430": {
+      "origem": "camisas femininas/216993646/008.jpg",
+      "numero": 8,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "7e9cb2a62a7c79e668fce878954aebeb555daff96d3d407321a95a8267a46531": {
+      "origem": "camisas femininas/216993646/009.jpg",
+      "numero": 9,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    },
+    "e4ff1b0f7248dd2de92dfd7a845ea62955d1e3f6b8336deedec50908a13e68f4": {
+      "origem": "camisas femininas/216993646/010.jpg",
+      "numero": 10,
+      "motivo": "O mesmo detalhe aparece, com SHA-256 idêntico, nas variantes do São Paulo com e sem Superbet. O enquadramento não mostra a personalização que distingue as variantes. As vistas específicas da frente, das costas e da nuca foram preservadas."
+    }
+  },
+  "30323b227605cfcf580d565ce0159e918867c7f5a31ba7d5fae0bb90f1b857e6": {
+    "4d6f8c7cef0c332fd3fec274a36a68c8b57a8d70b888bb0644c796acbf7083a5": {
+      "origem": "copa do mundo/230472472/001.jpg",
+      "numero": 1,
+      "correspondente": "camisas femininas/225579455/001.jpg",
+      "sha256Correspondente": "4d6f8c7cef0c332fd3fec274a36a68c8b57a8d70b888bb0644c796acbf7083a5",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "2fb6233e4c024ee34e06a96763a7dc0bdbd4aaad50571a2b71ac764de2407c2e": {
+      "origem": "copa do mundo/230472472/002.jpg",
+      "numero": 2,
+      "correspondente": "camisas femininas/225579455/002.jpg",
+      "sha256Correspondente": "03e2fe884475f01c83e77d93be5308503932d88f779f926848124403c25b1cca",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "7d4d9f75f79e4e01e9c60d11eb02e375268204a9ebfa67c76e482dfb0cf35747": {
+      "origem": "copa do mundo/230472472/003.jpg",
+      "numero": 3,
+      "correspondente": "camisas femininas/225579455/003.jpg",
+      "sha256Correspondente": "1b1c64f1ab5e20426c09e637e69187ade492affde9668de28bb40b7746e634f5",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "caf6ca9430140c17612b62bf4141e9c22f4fd7d1b5339478dc2ac63b7ffc9fe4": {
+      "origem": "copa do mundo/230472472/004.jpg",
+      "numero": 4,
+      "correspondente": "camisas femininas/225579455/004.jpg",
+      "sha256Correspondente": "0ba1035123b2bed07d228e29edb04ade943160c60a9611edffc254897ebc594e",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "c346a529d48405dbdf613b396e641a5cbeb8e2e3e78d7e2a17e64fcf503364fe": {
+      "origem": "copa do mundo/230472472/005.jpg",
+      "numero": 5,
+      "correspondente": "camisas femininas/225579455/005.jpg",
+      "sha256Correspondente": "4f52b704a7503f31db15811118740520c3ae6f751f8fdf4331caa77395d08bae",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "32fbdae22fe8705fb5c38b64a1bd715344cb300005af21de547f88ca8d97a280": {
+      "origem": "copa do mundo/230472472/006.jpg",
+      "numero": 6,
+      "correspondente": "camisas femininas/225579455/006.jpg",
+      "sha256Correspondente": "1dbb8c9470276dff1bb2e9af86d5dc73024c2e1893319f6544655596feafb70d",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "d34d910cc9cb06fd239f46092df79cba2f0242942a3ec34bdf73a1f9cf156c4c": {
+      "origem": "copa do mundo/230472472/007.jpg",
+      "numero": 7,
+      "correspondente": "camisas femininas/225579455/007.jpg",
+      "sha256Correspondente": "af26a1b670d02281c6d3897956f1ec8cfdf5dd4766d54732c76ee43b07592c7e",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "b91b21e576b2bde35199dc711cd239c95ea9abafc25760576c6617a50e8d4a7e": {
+      "origem": "copa do mundo/230472472/008.jpg",
+      "numero": 8,
+      "correspondente": "camisas femininas/225579455/008.jpg",
+      "sha256Correspondente": "2e469ae4f5d783872adb707db4f9e85f45ba4bc35d9a7bcaabaff3e7b2ea9167",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "cc60006611dee99f72c86fb6ff55491935230fc3530fdc5bc23df9bbcc71284d": {
+      "origem": "copa do mundo/230472472/009.jpg",
+      "numero": 9,
+      "correspondente": "camisas femininas/225579455/009.jpg",
+      "sha256Correspondente": "cc60006611dee99f72c86fb6ff55491935230fc3530fdc5bc23df9bbcc71284d",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "819d7c373485a827c4cccc13747a511111424101413aba648ab7c08e9ab504d1": {
+      "origem": "copa do mundo/230472472/010.jpg",
+      "numero": 10,
+      "correspondente": "camisas femininas/225579455/010.jpg",
+      "sha256Correspondente": "89c1b95efd6d4712b01b73bca3bcca50eadfa68576ba12edf81d996ddab53cae",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    }
+  },
+  "564b126ca07643d7d66654e28a8e9f1798352732855ad54117bd0c0c418b81bc": {
+    "7932c48f2f15abf91b7783d7d7e6bab729f36a41be8d5f1b04f84110b5f2bb8c": {
+      "origem": "copa do mundo/230479386/001.jpg",
+      "numero": 1,
+      "correspondente": "bundesliga/225579450/001.jpg",
+      "sha256Correspondente": "e82e00aed410f0e23cb668edd020cbfeb863a3c17f848f5e39e36b089c4ad448",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "4327796747acb93161dd520eef86ac7f5e62f22f6f5d310ffaa302ea81540db4": {
+      "origem": "copa do mundo/230479386/002.jpg",
+      "numero": 2,
+      "correspondente": "bundesliga/225579450/002.jpg",
+      "sha256Correspondente": "42bedb33d6379592b1c2993a4103c30ef8c5c76455965a4f8c97a0a039daba6f",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "01c62449b1d6f25640fc266b8b7f971f1eae63acf0e7705af0aab7c9c0e4307f": {
+      "origem": "copa do mundo/230479386/003.jpg",
+      "numero": 3,
+      "correspondente": "bundesliga/225579450/003.jpg",
+      "sha256Correspondente": "01c62449b1d6f25640fc266b8b7f971f1eae63acf0e7705af0aab7c9c0e4307f",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "2006bfad3ea9e5559d4fb6bb9f0c470aef41cc2c5bb073726ba8222a00042e36": {
+      "origem": "copa do mundo/230479386/004.jpg",
+      "numero": 4,
+      "correspondente": "bundesliga/225579450/004.jpg",
+      "sha256Correspondente": "7d09f6e4f373bc48b96fed433b7e38668df9baf87f3bf6d0ce26a53d16099374",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "8a8a0580fa0133d5cc80dae2cc087f46f9d242a822f729e3a216df7a564ecf0d": {
+      "origem": "copa do mundo/230479386/005.jpg",
+      "numero": 5,
+      "correspondente": "bundesliga/225579450/005.jpg",
+      "sha256Correspondente": "79911fa67706786ec0ee90160d96641f42a6b1181f55bade4f6d7d9c587d5638",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "18304d7c8f56e3999ce02fedfa938df417789daa3c52498343d44d04af3e8590": {
+      "origem": "copa do mundo/230479386/006.jpg",
+      "numero": 6,
+      "correspondente": "bundesliga/225579450/006.jpg",
+      "sha256Correspondente": "ce031873da96b81ca73870aeaba5313f259027c48fcf82a3e60d7268b2204845",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "8b1492fa5d76702c95a0e89a47dbdc98933507aff39c37f2cd8ea7e84ac1e0f5": {
+      "origem": "copa do mundo/230479386/007.jpg",
+      "numero": 7,
+      "correspondente": "bundesliga/225579450/007.jpg",
+      "sha256Correspondente": "f9029a1b69a519711fefdb2380a8bb72102bb58e3bcd941140fd1fde50cc39bf",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "d8627b8b7ff853d53eaeae01042d012dfd577e503dd0aba7731efef4707b14fb": {
+      "origem": "copa do mundo/230479386/008.jpg",
+      "numero": 8,
+      "correspondente": "bundesliga/225579450/008.jpg",
+      "sha256Correspondente": "d9125361b27e0a90fe7766848d820c5184aec5c6e5efbef6105a68f091665b78",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "a004292af49e957eb7c7e0f14957716068561153bc16837bdeb3f80ba7777f40": {
+      "origem": "copa do mundo/230479386/009.jpg",
+      "numero": 9,
+      "correspondente": "bundesliga/225579450/009.jpg",
+      "sha256Correspondente": "44285ffad9e501bb732e6f84bf7a3fb908d6e198b25cd8604f4056b48596a83d",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "274380fc849af1110c6b64f02371a95aa36a979ed66bb30cfc3b1821ebd93f39": {
+      "origem": "copa do mundo/230479386/010.jpg",
+      "numero": 10,
+      "correspondente": "bundesliga/225579450/010.jpg",
+      "sha256Correspondente": "481a3deec7873d69476a5d1a4cc515d3b3c85742adb353cc75da1fce2c53f087",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "cf0e5b208690c2e5d14ce63ad92d1f50ddb56a32ad72f89420b5366a084ab7bd": {
+      "origem": "copa do mundo/230479386/011.jpg",
+      "numero": 11,
+      "correspondente": "bundesliga/225579450/011.jpg",
+      "sha256Correspondente": "4dd91e7aba221ac689f75816b29ba3ea3003f5e886c478bbac96d7a63793d8aa",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    }
+  },
+  "01b654718dc53e210b85670230782d709f92676e36175746d567ecd4b6323ae0": {
+    "0ead60dd997abad12387a5b869ea869eb15f0de4fd1a83a9f639031558873ea4": {
+      "origem": "copa do mundo/230477060/001.jpg",
+      "numero": 1,
+      "correspondente": "camisas femininas/225579454/001.jpg",
+      "sha256Correspondente": "2b580aa6c9d3c21672ca87a1922a4558b182e5a74b6c89718158b469755eb742",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "4e96ad3d5934375b0b3e955f94ec02b7567ed5b36afedbf2964e5c15087530f8": {
+      "origem": "copa do mundo/230477060/002.jpg",
+      "numero": 2,
+      "correspondente": "camisas femininas/225579454/002.jpg",
+      "sha256Correspondente": "c3f0cdc28c00053fb2fba358848e6637276f4fcbc459d913499b295006d8dd11",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "0cefce34b3a75cd851e86d4fb05dab32c640903c1f95cf1ea1d80152ec453086": {
+      "origem": "copa do mundo/230477060/003.jpg",
+      "numero": 3,
+      "correspondente": "camisas femininas/225579454/003.jpg",
+      "sha256Correspondente": "0cefce34b3a75cd851e86d4fb05dab32c640903c1f95cf1ea1d80152ec453086",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "eeebc359e19609a48b0dc876800deac60c4707d9dfcce2567e1436ec27d52e14": {
+      "origem": "copa do mundo/230477060/004.jpg",
+      "numero": 4,
+      "correspondente": "camisas femininas/225579454/004.jpg",
+      "sha256Correspondente": "c4eb880698ebcd2dc4716537487cc2862d82068b90827522e233bed6a2887527",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "1b043880672190a599dcbea85f35a6fc0b7bb248c9da090bd08f0028b66b9e70": {
+      "origem": "copa do mundo/230477060/005.jpg",
+      "numero": 5,
+      "correspondente": "camisas femininas/225579454/005.jpg",
+      "sha256Correspondente": "e839d0001f8a24352511034eec68450f5aec0ff1e94b5e00bbc1f235e53a9f36",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "88986f5057d68dbc75295e27cc82c9e52e93f9c77098f0f635a3f8d77d90ee6b": {
+      "origem": "copa do mundo/230477060/006.jpg",
+      "numero": 6,
+      "correspondente": "camisas femininas/225579454/006.jpg",
+      "sha256Correspondente": "6e088f649dfaf90980b73213eb6bc329e726247f4c79866cf4a065ce9ee68c9a",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "d1bfaa43be8db09000fbf3e6c8c66ea285500e5701ed35528876d2dcda8df1d2": {
+      "origem": "copa do mundo/230477060/007.jpg",
+      "numero": 7,
+      "correspondente": "camisas femininas/225579454/007.jpg",
+      "sha256Correspondente": "4618f72a9278a0130f6eabbc7b488648089da9eb16b500cece336e7731109733",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "06a12f133aa34e647d8126ae29926fab1dbb3e8a28f864b3e0e37cb385fa4a1d": {
+      "origem": "copa do mundo/230477060/008.jpg",
+      "numero": 8,
+      "correspondente": "camisas femininas/225579454/008.jpg",
+      "sha256Correspondente": "a783e351fb0a18e0722294dff74c6e243c9008e0f3077d6e8dd9dc153a17de7e",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "1b3f5aa8bf55ae0af0d6313a64880f54e65123d3e5a503c05badc07cb05f8f7d": {
+      "origem": "copa do mundo/230477060/009.jpg",
+      "numero": 9,
+      "correspondente": "camisas femininas/225579454/009.jpg",
+      "sha256Correspondente": "544cc8ac3fb06dc668b0b64dab47fd07720736d3f3b723bdd168e7becc8857f2",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "ed87e2421607e82952b1fd4f7bd253e5d3342cc107400e1a468a78df71c0d65b": {
+      "origem": "copa do mundo/230477060/010.jpg",
+      "numero": 10,
+      "correspondente": "camisas femininas/225579454/010.jpg",
+      "sha256Correspondente": "79779f2b4d262d8987ba777dd608f6f4c3e3598f3943e87ecd3625e94d3e6557",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "a71edfb13d6163446eefd8f826b61c04e1b8562509e787bca17b6b6942bcd159": {
+      "origem": "copa do mundo/230477060/011.jpg",
+      "numero": 11,
+      "correspondente": "camisas femininas/225579454/011.jpg",
+      "sha256Correspondente": "32f3e22c0db9cc090daa964d13e1c6d48916b78dcfb31832a98bfb7e34037cf3",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    }
+  },
+  "85b56a6c5507254ca2ddaa86d39a85be23d1b9b16132cbd41f35a2f0aaef3827": {
+    "2f52ce4b2421756fd240681c157ae930297e608364f6429162bd884c5a631de9": {
+      "origem": "copa do mundo/230478064/001.jpg",
+      "numero": 1,
+      "correspondente": "camisas femininas/225579457/001.jpg",
+      "sha256Correspondente": "bfb17db0820918bed8328b70b07f8bb15d2e02b1ff9b505dc0e1b144e9ebbeff",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "bae1a6a8a423e4907ff9f710d2133651303680af2a1f606e4ab8e16b4b1a1aa7": {
+      "origem": "copa do mundo/230478064/002.jpg",
+      "numero": 2,
+      "correspondente": "camisas femininas/225579457/002.jpg",
+      "sha256Correspondente": "59254f73925cdc8e0379d8d9fcad628d513e7f6bd62e9048d6338200e93b0ff1",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "6c0a7f83d60e88d067f434d51f0d5511a3e348b20ee55d76cfb879c60cfd40ae": {
+      "origem": "copa do mundo/230478064/003.jpg",
+      "numero": 3,
+      "correspondente": "camisas femininas/225579457/003.jpg",
+      "sha256Correspondente": "341481a26448d82311013d7451882933cc749b743eb4095e7aa20bb434d70567",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "4e437902004d6ba4eeea13c340cba60f15ddbc60aa3fb5c0fef151ae0a0335a2": {
+      "origem": "copa do mundo/230478064/004.jpg",
+      "numero": 4,
+      "correspondente": "camisas femininas/225579457/004.jpg",
+      "sha256Correspondente": "85e6856f27afef281b8bbdafe9ecd7b8175133c3f001b348eb273569df94c693",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "90ff7ec0317fe98fe293d01191140b8f5d319ab1e38e8a688dc6d8644814d5e5": {
+      "origem": "copa do mundo/230478064/005.jpg",
+      "numero": 5,
+      "correspondente": "camisas femininas/225579457/005.jpg",
+      "sha256Correspondente": "45f03f795aa404d52e70e03df15749ae7eea9bc8453cf3853f8e9660feb20035",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "f95a09391e6e7c982fc00e1fb24f7b05f46c21e2c058578f55ea67ba83a89315": {
+      "origem": "copa do mundo/230478064/006.jpg",
+      "numero": 6,
+      "correspondente": "camisas femininas/225579457/006.jpg",
+      "sha256Correspondente": "532969abd996523a5f925e59125e485d7abeecffedaf4f24bdce48918259cb6f",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "6f3e8d3dbe7a42e8885f5c643bf8db01f94459c5d2722982194287a83540ad92": {
+      "origem": "copa do mundo/230478064/007.jpg",
+      "numero": 7,
+      "correspondente": "camisas femininas/225579457/007.jpg",
+      "sha256Correspondente": "0319210108e49e29e04a0e208e344904a9d91d7569c6cd883c4ca0c6c75c824a",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "2b82b2bcf231d8526d2db78005f88e9c16581241a935937b6fae3783edfa8712": {
+      "origem": "copa do mundo/230478064/008.jpg",
+      "numero": 8,
+      "correspondente": "camisas femininas/225579457/008.jpg",
+      "sha256Correspondente": "0ee8f66df9e139178d18ae014b5000ab26e5098d65f53b4ae70e082e6a8a1067",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "6d4ae4b90d81d263497e9eefe8fedac395219ad1248aac203f3422a169f1c694": {
+      "origem": "copa do mundo/230478064/009.jpg",
+      "numero": 9,
+      "correspondente": "camisas femininas/225579457/009.jpg",
+      "sha256Correspondente": "99a36b5e1007976f6f056cd28a86f05a16d6bdc1d6f65a52f4aa904326461e31",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "505f56dc285596018395ff99dc466a30ac75aa0a0f429fc96d3b63ec4a82610a": {
+      "origem": "copa do mundo/230478064/010.jpg",
+      "numero": 10,
+      "correspondente": "camisas femininas/225579457/010.jpg",
+      "sha256Correspondente": "409a7238d7e9646c9fddcfb07fd0d9637965b3b5c6874abb1333d20bd5b0cfe2",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    }
+  },
+  "e979f8ff951671242ba03c365357f60428523a309dd58bdab468d9a7cb7222c7": {
+    "cb19d80dbd795f9cfd6d402f91e355c1294273ec4046fb2e89ac40ff1c1d6241": {
+      "origem": "copa do mundo/230478890/001.jpg",
+      "numero": 1,
+      "correspondente": "camisas femininas/225579459/001.jpg",
+      "sha256Correspondente": "26de6898fc3e203be805fbd4249076c0ace06075537eee41af8a48f226f8ce0a",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "781580e694022e9ed13f116af2c752df298890e7831165c4065fe21cccb56e67": {
+      "origem": "copa do mundo/230478890/002.jpg",
+      "numero": 2,
+      "correspondente": "camisas femininas/225579459/002.jpg",
+      "sha256Correspondente": "b1fa37f639e7125e2590e962f1a88bfdaa6cdbc65d44329a3599b633888dbb3b",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "ab1340b0ee2e4022c84a4dbc903f7442d2e2865e27450a3fd4b3f9577a88b111": {
+      "origem": "copa do mundo/230478890/003.jpg",
+      "numero": 3,
+      "correspondente": "camisas femininas/225579459/003.jpg",
+      "sha256Correspondente": "b9c52e4f3124b08d3957d75762e5b3de27026ddff86dbf06893c3b380d498f3b",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "a81d919cc3fb7de3e7d082a6c3e98bd2ec00f430abc58e652a73604762cab283": {
+      "origem": "copa do mundo/230478890/004.jpg",
+      "numero": 4,
+      "correspondente": "camisas femininas/225579459/004.jpg",
+      "sha256Correspondente": "2788a13ef707a115e9a17f2a7ac8b8456c739eed9dd069bd31edc8084b75c385",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "5ecae9174c4611261e1e21262eee46d5ad2a911e10ebdd71442c78fd01f551bc": {
+      "origem": "copa do mundo/230478890/005.jpg",
+      "numero": 5,
+      "correspondente": "camisas femininas/225579459/005.jpg",
+      "sha256Correspondente": "8ce3dd90087b121e9e9be5bcc7c2071c1631acac3f16912248233f55fa9686a5",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "91b6211687fc4fae557445d685fbf20217dc49999b87cba6db10d0ed681f351e": {
+      "origem": "copa do mundo/230478890/006.jpg",
+      "numero": 6,
+      "correspondente": "camisas femininas/225579459/006.jpg",
+      "sha256Correspondente": "450a75ba703b897c54e48d23f4226cbde61bc04a7cbec3943183e88cf9907ddb",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "5364a75587b59aeb115fa0a90a73656d978eb0432f27cc240bcdbce28ad771e8": {
+      "origem": "copa do mundo/230478890/007.jpg",
+      "numero": 7,
+      "correspondente": "camisas femininas/225579459/007.jpg",
+      "sha256Correspondente": "178256f69428af006f0b53496e7a3c13938996d5b1a0bbcb3147962bc2f4fbf5",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "cb02fa565715d5779de71f1fa428706cd48589156cd67412cf65594578be99f9": {
+      "origem": "copa do mundo/230478890/008.jpg",
+      "numero": 8,
+      "correspondente": "camisas femininas/225579459/008.jpg",
+      "sha256Correspondente": "ead11cbb2a74cb697020ac37a7bed6b3d37ca70531517881cbeeacf6a2440ac7",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "bfbb3adede523f49909a105eb76113ec2850b2af90abe01e9e345d424bd3fa21": {
+      "origem": "copa do mundo/230478890/009.jpg",
+      "numero": 9,
+      "correspondente": "camisas femininas/225579459/009.jpg",
+      "sha256Correspondente": "b1c7c0d079cf3d64f034f313e6e449f9bf6d44bac2e73bc8001eacddaca327f9",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    },
+    "272f86b088597bc69e7f7f45754f83906efe8564cf84b1561c1acd13ddb6d63c": {
+      "origem": "copa do mundo/230478890/010.jpg",
+      "numero": 10,
+      "correspondente": "camisas femininas/225579459/010.jpg",
+      "sha256Correspondente": "1f915c8c67ca0a03152c4c5336c269109caa433881e53d3dbbff0b7aa01737d1",
+      "motivo": "Mesmo enquadramento e conteúdo comprovados pela comparação visual das folhas e dos pixels da cópia WebP. A fotografia já está na ficha principal."
+    }
+  },
+  "1fa66288c14f5b4bf801988554931530827a84c87271651943cc6df18b3e4e77": {
+    "6a78d1de38c9db9e47bd340fb0ced268b01f5a7216dc8315a55482569df7fe88": {
+      "origem": "seleções geral/225579390/001.jpg",
+      "numero": 1,
+      "correspondente": "copa do mundo/230472292/001.jpg",
+      "sha256Correspondente": "3b9c88e395db4f6e1c12272212ce10a87305727919b7b84d64ffdcb97f136721",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "1d3082963a4b68efa34f282766e04588d161a027a83781b43c31faf5f54d9781": {
+      "origem": "seleções geral/225579390/002.jpg",
+      "numero": 2,
+      "correspondente": "copa do mundo/230472292/002.jpg",
+      "sha256Correspondente": "b0aa9b7932c1ccdf93c1c4bc731957265446e6701ad6e6c9aebb10feaffe859c",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "5b69e0ba32ea33802ae3970e36edf64c99f2753232de902d5670d5ded30ff8a6": {
+      "origem": "seleções geral/225579390/003.jpg",
+      "numero": 3,
+      "correspondente": "copa do mundo/230472292/003.jpg",
+      "sha256Correspondente": "b562f548851f6e4b508690753258b0dd2334081f8400f006d3487f3cae3275d1",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "f8758c6ac8abb8fdd1184e79271bfbe0d9b89bc826ccb21c234e93a8554f0625": {
+      "origem": "seleções geral/225579390/004.jpg",
+      "numero": 4,
+      "correspondente": "copa do mundo/230472292/004.jpg",
+      "sha256Correspondente": "d87811c90df324f5aa158c43bf5c3a65a58477305ac28fda9167889a6339eefc",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "a61a8e2ff5197e7dcb80c41a7d28cce9ef249af7c75b640274804adbd757c07d": {
+      "origem": "seleções geral/225579390/005.jpg",
+      "numero": 5,
+      "correspondente": "copa do mundo/230472292/005.jpg",
+      "sha256Correspondente": "b7edcc37361ba80557de93e4de477c9b18b31ab9b34f3f58a6a3e507edd6c480",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "5ecf905c3f5f4d8270d3fcd68e548ec4b776c679a431878e11c69e89c53a5add": {
+      "origem": "seleções geral/225579390/006.jpg",
+      "numero": 6,
+      "correspondente": "copa do mundo/230472292/006.jpg",
+      "sha256Correspondente": "60bcb49bdb25a808bc8b4ad17d65e586b5f5a6f662eee6bbd3923acefef234c5",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "dafdaedb1cd019760e6f0028a97b9ab8fbc071384e89fc792a6980acb6ea8bcf": {
+      "origem": "seleções geral/225579390/007.jpg",
+      "numero": 7,
+      "correspondente": "copa do mundo/230472292/007.jpg",
+      "sha256Correspondente": "345259e361ee8c273a1407d0f9233cb6d2c4f9eb2129026e8b1c6c1d3002cc31",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "d7d296f52ced6b989a1d7c645682e26b37053d8898e3a033494ca5af2525b4ac": {
+      "origem": "seleções geral/225579390/008.jpg",
+      "numero": 8,
+      "correspondente": "copa do mundo/230472292/008.jpg",
+      "sha256Correspondente": "403fa1ef6e41e2669ba123ab3264eb6da3a293f6571b070319ea3b9cd2077145",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "d98b2ffddf0e2590c204984d761f5c54356e9ab2b69549e4c02ea0fd3a2366d9": {
+      "origem": "seleções geral/225579390/010.jpg",
+      "numero": 10,
+      "correspondente": "copa do mundo/230472292/010.jpg",
+      "sha256Correspondente": "35e85f351d755782fab7b26d3d650a6a14fafee37df1e0f0b105ed03547139b6",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "876fdebf6b9a6891232943bd4208c72caef2a058e879e7c546b06dd27b51b279": {
+      "origem": "seleções geral/225579390/011.jpg",
+      "numero": 11,
+      "correspondente": "copa do mundo/230472292/011.jpg",
+      "sha256Correspondente": "fbad6928f360c7c87766bb6c8a3ed99d21eed96fd05c7af569480237f12ec6ee",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "5c3663cc678eccd53a0355f0ed35354a7b63b4bd86096e0d0eb33766325e0fa2": {
+      "origem": "seleções geral/225579390/012.jpg",
+      "numero": 12,
+      "correspondente": "copa do mundo/230472292/012.jpg",
+      "sha256Correspondente": "ab91720c87c1ed6f62edaeae376bde687a00ad5974c3afd337f592a37f2f12ed",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    }
+  },
+  "b71d6021ef5431078c9e8bb1cb20ee188e43457ddd1240b78a479404bf885442": {
+    "df4b847c891aaea60798f8ecfcb16f49c53d4629e5b7f37dac46e48bac9d393f": {
+      "origem": "seleções geral/225579393/001.jpg",
+      "numero": 1,
+      "correspondente": "copa do mundo/230478259/001.jpg",
+      "sha256Correspondente": "b6379a4849f77b9a18631908204bd290dd107e44b63746aa584bbd839230c81f",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "fb2c09e2864e0afe4cfc338e97dd95aeaa0d44475d29e74a568cbbf14b18c96d": {
+      "origem": "seleções geral/225579393/002.jpg",
+      "numero": 2,
+      "correspondente": "copa do mundo/230478259/002.jpg",
+      "sha256Correspondente": "d9758dd06b62c80d7c99a440d6f1c5887242091b5b67f49588c56f395359c593",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "ee911e06dceb871118bc6e181859bc3400c4368e6178e6b6b5ef425429fdfd1e": {
+      "origem": "seleções geral/225579393/003.jpg",
+      "numero": 3,
+      "correspondente": "copa do mundo/230478259/003.jpg",
+      "sha256Correspondente": "f871c36392c7ffb81b7418b3506dc66decf941c766bd9e0a34e1480db25a160c",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "763a962b207f24327520dd535c02bc08c07cffd255cfce33580747e07a26a71b": {
+      "origem": "seleções geral/225579393/004.jpg",
+      "numero": 4,
+      "correspondente": "copa do mundo/230478259/004.jpg",
+      "sha256Correspondente": "763a962b207f24327520dd535c02bc08c07cffd255cfce33580747e07a26a71b",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "557cc4987bdf49f98d6c6357180a6ec91f0e5181d5e3cb5fc451a336e90643c9": {
+      "origem": "seleções geral/225579393/005.jpg",
+      "numero": 5,
+      "correspondente": "copa do mundo/230478259/005.jpg",
+      "sha256Correspondente": "15d456f6f94f9b2f4ad1a8703b3dbf8b7d753fb684e3180cfd2a7c879e7ee919",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "8895f7b8115a8a1cc4bd5aec22b3d10d42571a7aba4c33a414f5de82c65a7795": {
+      "origem": "seleções geral/225579393/006.jpg",
+      "numero": 6,
+      "correspondente": "copa do mundo/230478259/006.jpg",
+      "sha256Correspondente": "124776c549a6a2f07b75a4b62ff9e01b3feeb8c25a34fb0eef1a796449315a8f",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "7f1c97657eec58792477e57689848a1fa0569f434856ad42e1bc0f268d2f6e81": {
+      "origem": "seleções geral/225579393/007.jpg",
+      "numero": 7,
+      "correspondente": "copa do mundo/230478259/007.jpg",
+      "sha256Correspondente": "9ee4a1096ce8929fc3437516a8b714031f0913ce4dfb4b1b711424f463fb8155",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "fcaae22115cc1ff328457875d3923cbc0adab9f902d95ae87fe8734758686a2a": {
+      "origem": "seleções geral/225579393/008.jpg",
+      "numero": 8,
+      "correspondente": "copa do mundo/230478259/008.jpg",
+      "sha256Correspondente": "bc0ef60758306d356c4011cd14d131b57099f3cc71ae0418f9f85625f79538af",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "c54adef65b89bebbc5fae29061dd75a0d94797d32e475272fa1c9a75cb3fe51a": {
+      "origem": "seleções geral/225579393/009.jpg",
+      "numero": 9,
+      "correspondente": "copa do mundo/230478259/009.jpg",
+      "sha256Correspondente": "27189f38f792e642d8512b8bea89ace846770e8a9a9316d3a3060f802aa962ac",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "fda96a8dd2e9b5a9c1b40d3aec6b0a206fc01ea7a2af9c644bf3ff5c374d331e": {
+      "origem": "seleções geral/225579393/010.jpg",
+      "numero": 10,
+      "correspondente": "copa do mundo/230478259/010.jpg",
+      "sha256Correspondente": "3a133921ffa74879ec6eaa71bb4f06a38fe238b7513bb35dfbc1f5d139f365b2",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "b5f299bf4b0012d7a9fa8b95ff194b185717489f455d48870193ce8cc2e0c5f7": {
+      "origem": "seleções geral/225579393/011.jpg",
+      "numero": 11,
+      "correspondente": "copa do mundo/230478259/011.jpg",
+      "sha256Correspondente": "18c00ab54b58144df6d6b48a40d8e5e72d2c4722fb135deaadfb06496d89f996",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "39c87e9bb2ca036e65bf6c4012e420b90ab4c4aa029fc0b4e37c80338f47753f": {
+      "origem": "seleções geral/225579393/012.jpg",
+      "numero": 12,
+      "correspondente": "copa do mundo/230478259/012.jpg",
+      "sha256Correspondente": "0dc86f6c39ba086ad2b4e4c1969e7c32f380298d651324b0bd3c767aa3f0e29b",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    }
+  },
+  "74ff227950ab2a0991027410b3587a105bf27ed2aebafcfce6e6d2eadf5499c2": {
+    "d4f8e9b3627b43b0cf34a08485bc11968052402ff5de1271b89135fc10c9a797": {
+      "origem": "seleções geral/225579395/001.jpg",
+      "numero": 1,
+      "correspondente": "copa do mundo/230477263/001.jpg",
+      "sha256Correspondente": "839af096655da7b7337994ae4bac3d9ba4d39bd0a1c7b99fceb92af6fa639aa2",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "699c631e73c882e2d74d859b3374ab4886f8c34fed1a8021165d61ad820e6bf3": {
+      "origem": "seleções geral/225579395/002.jpg",
+      "numero": 2,
+      "correspondente": "copa do mundo/230477263/002.jpg",
+      "sha256Correspondente": "466e7ed61be2baa8da7f3ae861be95e18751ba1775de0f1967f0dacfc21ce158",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "bb3c579750244029ef97f2f0c8168943a634c6ad7dee8225e630b203a5d9f9ce": {
+      "origem": "seleções geral/225579395/003.jpg",
+      "numero": 3,
+      "correspondente": "copa do mundo/230477263/003.jpg",
+      "sha256Correspondente": "9cb7c393d475d27a79cb6d0cab21f7215e5d1f5c419225e6672f1d81616fc23d",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "3d2900705bbcc17efd2c8db93e32cb2c479efb1ce059151c77219239c62d6ea3": {
+      "origem": "seleções geral/225579395/004.jpg",
+      "numero": 4,
+      "correspondente": "copa do mundo/230477263/004.jpg",
+      "sha256Correspondente": "3d2900705bbcc17efd2c8db93e32cb2c479efb1ce059151c77219239c62d6ea3",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "f39bb3140c71e2cb23ca952dc2e277c4a45fe9d5b269a25838ccd405336e5975": {
+      "origem": "seleções geral/225579395/005.jpg",
+      "numero": 5,
+      "correspondente": "copa do mundo/230477263/005.jpg",
+      "sha256Correspondente": "7133490fd26004fb6ec61b2df4ed0786d2303c74f8fe844568274260d4f9357e",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "a4a609aca774f3ba768f0044eb5111486907e5ff63565ce1d0fabf534cb5b5fd": {
+      "origem": "seleções geral/225579395/006.jpg",
+      "numero": 6,
+      "correspondente": "copa do mundo/230477263/006.jpg",
+      "sha256Correspondente": "a5e62af16571dbe6fa55f828672e7c4e2a643cfc6607b412f78107bbb4966141",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "59e6c5491febc61e8765e5a03d4323467241fc457133dcfbb6e3d17517e91dc6": {
+      "origem": "seleções geral/225579395/007.jpg",
+      "numero": 7,
+      "correspondente": "copa do mundo/230477263/007.jpg",
+      "sha256Correspondente": "0404fa06bf15dc000fdb941e8306a40269f8881587806fbe95eefc2456e23534",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "dcd21e48cedb143dc81f5e7cab6104ed29bea44b0b6416e160b96cbf7cdb616d": {
+      "origem": "seleções geral/225579395/008.jpg",
+      "numero": 8,
+      "correspondente": "copa do mundo/230477263/008.jpg",
+      "sha256Correspondente": "574f95d3e6615c52b20839ea1ca148b9a11e660a98ea89a42ea422355b969e5d",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "e7127cee0dcf365fea98dc73d0460aa618c344ae89a0dd04a8f7720483e46e6b": {
+      "origem": "seleções geral/225579395/009.jpg",
+      "numero": 9,
+      "correspondente": "copa do mundo/230477263/009.jpg",
+      "sha256Correspondente": "1b59ff29ac2c6c5c990c032908b681535c2fcf25c44fea38c77434cd566cdcc6",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "ccfde970651db20d3904dd3917592a0e923ac7e25b82992bbe4942086ed3b302": {
+      "origem": "seleções geral/225579395/010.jpg",
+      "numero": 10,
+      "correspondente": "copa do mundo/230477263/010.jpg",
+      "sha256Correspondente": "2918b72a1be13516f4e06ea975eda75a3fcea4bebb820216f11d86beb53bcc58",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "c900193f50264b4ca25e2cf780a970c9b46d1772795df0f3a65a7f9cbc295595": {
+      "origem": "seleções geral/225579395/011.jpg",
+      "numero": 11,
+      "correspondente": "copa do mundo/230477263/011.jpg",
+      "sha256Correspondente": "d6fa75f65aa4c50bc42a3869704ba8f954de96416a99b584b3588fd9b1633915",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "c68ac1d80ee28391bc68a9812433ca9d086807598ba5a065729da02644f4a363": {
+      "origem": "seleções geral/225579395/012.jpg",
+      "numero": 12,
+      "correspondente": "copa do mundo/230477263/012.jpg",
+      "sha256Correspondente": "525c6fc8cc3935330a30068ca68abd8c3aa7d18bb29cd67c6ffdf997f70582a4",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    }
+  },
+  "2b39ae5b11c52aa8e8433855a641dc71c941d6c762064ca6afe1d0093a3a1210": {
+    "abb765f4b827be95e5ed2b008177f99129ba88bbb511e4d8e8222041012815f7": {
+      "origem": "seleções geral/225579576/001.jpg",
+      "numero": 1,
+      "correspondente": "copa do mundo/230479617/001.jpg",
+      "sha256Correspondente": "342646f519988a690f31bf6120b8941145ad43d125095afb28eea1cccf8878f1",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "763a6b2f9654c11c914dcdb35aeb3cac70d425e9d8f7eb3439d4fbd9ef1df443": {
+      "origem": "seleções geral/225579576/002.jpg",
+      "numero": 2,
+      "correspondente": "copa do mundo/230479617/002.jpg",
+      "sha256Correspondente": "33823ddb0e3ad3f3fa7d853e751811bd4f65b3a1d6203d7f692e1cec22cd2257",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "815bff5eca8e71464b40a9ba795f569587ad1afa4280cac6d53bccb5b17f9566": {
+      "origem": "seleções geral/225579576/003.jpg",
+      "numero": 3,
+      "correspondente": "copa do mundo/230479617/003.jpg",
+      "sha256Correspondente": "e0aa7712802b35de17470c31d07d98378d5961b3b96a90b83276519561266f2a",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "7b35818595ac2342d573e63a1dbbf81c4c024f5401ba3c1f08aa6d086503ebb9": {
+      "origem": "seleções geral/225579576/004.jpg",
+      "numero": 4,
+      "correspondente": "copa do mundo/230479617/004.jpg",
+      "sha256Correspondente": "8c4341096e04ef4419759727eb802e5d7351c621a642297530a61ade388536e0",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "1e0f3f4b769e8effae358f2e2b56c846164bf77b210d56dabd714a76e96c6823": {
+      "origem": "seleções geral/225579576/005.jpg",
+      "numero": 5,
+      "correspondente": "copa do mundo/230479617/005.jpg",
+      "sha256Correspondente": "52275be85329b91bf7d38da4965240a41079a2b9d0a13b306d63a941d511ce10",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "1fc67220cf8af70ab709b162c575a8cb9e45a7e7961946098bafba6066f8bc8a": {
+      "origem": "seleções geral/225579576/006.jpg",
+      "numero": 6,
+      "correspondente": "copa do mundo/230479617/006.jpg",
+      "sha256Correspondente": "ddca8685d42df5a10a1596e17e0f0c359d650131bec006814969e8a379ef86f4",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "a04d19889d0e563d7bf88923382f6f1dc6aa9f4ef09e83f2439ca7f97165f777": {
+      "origem": "seleções geral/225579576/007.jpg",
+      "numero": 7,
+      "correspondente": "copa do mundo/230479617/007.jpg",
+      "sha256Correspondente": "b6196175ab2097aec0dccbb3ec8113e16fce2b82ce55cb38dc4fe1b8c20ad5be",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "890b2b9baca403667ccebee8f1f53df473f08f600430fb7c9fcc472599d204bc": {
+      "origem": "seleções geral/225579576/009.jpg",
+      "numero": 9,
+      "correspondente": "copa do mundo/230479617/009.jpg",
+      "sha256Correspondente": "dde61ba121919bf1fccef4ac486827d2bdafaca03e67295bc6a1c92b17e5c55f",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "1939eeb13c58596afcc5af1e08c915aa145d5353d58fa1975b9e11426d8a6ca6": {
+      "origem": "seleções geral/225579576/010.jpg",
+      "numero": 10,
+      "correspondente": "copa do mundo/230479617/010.jpg",
+      "sha256Correspondente": "2c0afcbc17be3e589d78fb4f388f3f2ec688b61196ef31b3bc1a380da86cad88",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    },
+    "8a98a04e6fd1e542f4a70f6c477f5658a74e6b180c179c4836d5e9723056b56b": {
+      "origem": "seleções geral/225579576/011.jpg",
+      "numero": 11,
+      "correspondente": "copa do mundo/230479617/011.jpg",
+      "sha256Correspondente": "178ca080229e0beb579910182df3f1486e49b7fb1b5bed1ec58c5e6797f40faf",
+      "motivo": "Mesma fotografia conferida na folha comparativa e por comparação de pixels. Mantida a imagem da ficha principal."
+    }
+  }
+}

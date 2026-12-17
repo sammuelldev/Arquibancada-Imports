@@ -1,33 +1,25 @@
 import { access, readFile } from 'node:fs/promises';
 import path from 'node:path';
-import vm from 'node:vm';
-import { classifyProduct, parseKitVersion, parseSeason } from './normalization.mjs';
+import { validateCatalog } from '../../../catalogo-local.mjs';
 
 export async function loadCurrentProducts(root = process.cwd()) {
-  const filename = path.join(root, 'produtos.js');
-  const source = await readFile(filename, 'utf8');
-  const context = vm.createContext({});
-  return Array.from(vm.runInContext(`${source}\n;produtos`, context, { filename }));
+  const source = await readFile(path.join(root, 'catalogo.json'), 'utf8');
+  return validateCatalog(JSON.parse(source));
 }
 
-export async function auditCurrentCatalog(root, taxonomy) {
+export async function auditCurrentCatalog(root) {
   const products = await loadCurrentProducts(root);
+  const categoryCounts = {};
   const rows = [];
   for (const product of products) {
-    const classification = classifyProduct({ team: product.time, declaredKind: product.categoria === 'selecao' ? 'national_team' : 'club', league: product.liga, retro: parseKitVersion(product.versao, product.nome).retro }, taxonomy);
-    const season = parseSeason(product.temporada);
-    const imagePaths = [...new Set([product.img, ...(product.imgs ?? [])].filter(Boolean))];
+    const photos = new Set([product.capa, ...product.galeria]);
     const missingImages = [];
-    for (const image of imagePaths) {
-      try { await access(path.resolve(root, image)); } catch { missingImages.push(image); }
+    for (const file of photos) {
+      try { await access(path.join(root, file)); } catch { missingImages.push(file); }
     }
-    rows.push({ id: product.id, team: product.time, category: classification.primaryId, retro: classification.retro, season: season.label, missingImages });
+    categoryCounts[product.secao] = (categoryCounts[product.secao] || 0) + 1;
+    rows.push({ codigo: product.codigo, secao: product.secao, photos: photos.size, missingImages });
   }
-  return {
-    productCount: products.length,
-    categoryCounts: Object.fromEntries([...new Set(rows.map(row => row.category))].map(id => [id, rows.filter(row => row.category === id).length])),
-    retroCount: rows.filter(row => row.retro).length,
-    missingImageCount: rows.reduce((sum, row) => sum + row.missingImages.length, 0),
-    rows,
-  };
+  return { productCount: rows.length, categoryCounts,
+    missingImageCount: rows.reduce((sum, row) => sum + row.missingImages.length, 0), rows };
 }

@@ -1,12 +1,13 @@
-import { cpSync, existsSync, readdirSync } from "node:fs";
-import { resolve } from "node:path";
+import { cpSync, existsSync, readdirSync, readFileSync, mkdirSync } from "node:fs";
+import { dirname, resolve } from "node:path";
 import { defineConfig } from "vite";
 
 const projectRoot = process.cwd();
-const localAssetDirectories = ["img"];
+import { validateCatalog } from "./catalogo-local.mjs";
 const classicScripts = ["catalogo-config.js", "catalog-search.js", "script.js"];
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
+  appType: "mpa",
   base: "./",
   server: {
     host: "127.0.0.1",
@@ -20,7 +21,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         store: resolve(projectRoot, "index.html"),
-        ...(existsSync(resolve(projectRoot, "admin.html")) ? { admin: resolve(projectRoot, "admin.html") } : {})
+        ...(mode !== "storefront" && existsSync(resolve(projectRoot, "admin.html")) ? { admin: resolve(projectRoot, "admin.html") } : {})
       }
     }
   },
@@ -29,15 +30,15 @@ export default defineConfig({
     writeBundle(outputOptions) {
       const outputDirectory = outputOptions.dir || resolve(projectRoot, "dist");
 
-      for (const directory of localAssetDirectories) {
-        const source = resolve(projectRoot, directory);
-        if (existsSync(source)) {
-          cpSync(source, resolve(outputDirectory, directory), { recursive: true });
-        }
+      const products = validateCatalog(JSON.parse(readFileSync(resolve(projectRoot, "catalogo.json"), "utf8")));
+      const photos = new Set(products.flatMap(product => [product.capa, ...product.galeria]));
+      for (const photo of photos) {
+        const target = resolve(outputDirectory, photo);
+        mkdirSync(dirname(target), { recursive: true });
+        cpSync(resolve(projectRoot, photo), target);
       }
-
       const banners = readdirSync(projectRoot).filter(file => /^hero-[a-z0-9]+\.jpg$/.test(file));
-      for (const file of [...classicScripts, ...banners]) {
+      for (const file of ["catalogo.json", ...classicScripts, ...banners]) {
         const source = resolve(projectRoot, file);
         if (existsSync(source)) {
           cpSync(source, resolve(outputDirectory, file));
@@ -45,4 +46,4 @@ export default defineConfig({
       }
     }
   }]
-});
+}));
