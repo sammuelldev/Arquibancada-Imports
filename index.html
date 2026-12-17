@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arquibancada Store | Camisas de futebol</title>
+  <meta name="description" content="Catálogo de camisas de futebol da Arquibancada Store. Explore os modelos e suas fotos.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Arquibancada Store | Camisas de futebol">
+  <meta property="og:description" content="Camisas de clubes, seleções e modelos femininos. Prévia do catálogo.">
+  <meta property="og:image" content="hero-bg.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Pular para o conteúdo</a>
+
+  <!-- NAV -->
+  <nav class="site-nav" aria-label="Navegação principal">
+    <a href="#inicio" class="logo-img-wrap" aria-label="Arquibancada Store, início">
+      <img src="logo.png" alt="Arquibancada Store" class="nav-logo">
+    </a>
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-expanded="false" aria-controls="leagueShortcuts" aria-label="Abrir ligas">
+      <span class="menu-icon" aria-hidden="true">☰</span>
+      <span class="menu-toggle-label">Ligas</span>
+    </button>
+    <div class="nav-links" id="leagueShortcuts">
+      <button type="button" class="league-link" data-league="brasileirao" aria-label="Brasileirão" aria-pressed="false" title="Brasileirão">
+        <img src="icon-brasileirao.png" alt="Brasileirão" class="liga-icon">
+      </button>
+      <button type="button" class="league-link" data-league="laliga" aria-label="La Liga" aria-pressed="false" title="La Liga">
+        <img src="icon-laliga.png" alt="La Liga" class="liga-icon">
+      </button>
+      <button type="button" class="league-link" data-league="premier" aria-label="Premier League" aria-pressed="false" title="Premier League">
+        <img src="icon-premier.png" alt="Premier League" class="liga-icon">
+      </button>
+      <button type="button" class="league-link" data-league="bundesliga" aria-label="Bundesliga" aria-pressed="false" title="Bundesliga">
+        <img src="icon-bundesliga.png" alt="Bundesliga" class="liga-icon">
+      </button>
+      <button type="button" class="league-link" data-league="seriea" aria-label="Serie A" aria-pressed="false" title="Serie A">
+        <img src="icon-seriea.png" alt="Série A" class="liga-icon">
+      </button>
+      <button type="button" class="league-link" data-league="ligue1" aria-label="Ligue 1" aria-pressed="false" title="Ligue 1">
+        <img src="icon-ligue1.png" alt="Ligue 1" class="liga-icon">
+      </button>
+    </div>
+    <div class="nav-right">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="searchInput">Buscar time ou camisa</label>
+        <input type="search" placeholder="Buscar time ou camisa" id="searchInput" oninput="filterProducts()">
+      </div>
+    </div>
+  </nav>
+
+  <main id="mainContent">
+  <!-- HERO -->
+  <section class="hero" id="inicio" aria-labelledby="heroTitle">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Arquibancada Store</p>
+      <h1 id="heroTitle">Vista a camisa<br>do seu time.</h1>
+      <p>Clubes brasileiros e internacionais, seleções e modelos retrô. Conheça os modelos e explore as galerias de fotos.</p>
+      <a class="hero-cta" href="#catalogo">Ver camisas</a>
+    </div>
+  </section>
+
+  <!-- FILTER BAR -->
+  <nav class="filter-bar" aria-label="Seções do catálogo">
+    <button class="filter-btn active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+    <button class="filter-btn" type="button" data-filter="clubes" aria-pressed="false">Clubes</button>
+    <button class="filter-btn" type="button" data-filter="selecoes" aria-pressed="false">Seleções</button>
+    <button class="filter-btn" type="button" data-filter="femininas" aria-pressed="false">Femininas</button>
+  </nav>
+
+  <!-- AVISO WHATSAPP -->
+  <div class="wpp-notice">
+    <div class="wpp-notice-inner">
+      
+      <div class="wpp-notice-center">
+      <div class="wpp-notice-title">Prévia do catálogo</div>
+        <div class="wpp-notice-text">Explore as fichas, compare os modelos e abra as fotos em tamanho maior.</div>
+      </div>
+      <a class="wpp-notice-btn" href="#catalogo">Explorar camisas</a>
+    </div>
+  </div>
+
+  <!-- QUEM SOMOS -->
+  <section class="quem-somos" aria-labelledby="quemSomosTitle">
+    <div class="qs-image" role="img" aria-label="Camisas de futebol em um estádio" ></div>
+    <div class="qs-content">
+      <p class="section-eyebrow">A loja</p>
+      <h2 class="qs-title" id="quemSomosTitle">Feita por quem vive a torcida.</h2>
+      <p class="qs-text">A Arquibancada Store reúne camisas de clubes, seleções e modelos retrô para quem gosta de levar o futebol para além do estádio. </p>
+      <a class="qs-btn" href="#catalogo">Ver catálogo</a>
+    </div>
+  </section>
+
+  <section class="tagline-reveal" aria-label="A camisa também conta uma história">
+    <p class="tagline-copy" id="taglineCopy">O futebol também se veste. Vista as cores que fazem parte da sua história.</p>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="main" id="catalogo" aria-labelledby="catalogTitle">
+    <div class="featured-teams" id="featuredTeamsSection" hidden>
+      <div class="featured-heading">
+        <p class="section-eyebrow">Atalhos por clube</p>
+        <h2>Clubes em destaque</h2>
+      </div>
+      <div class="featured-team-list" id="featuredTeams" aria-label="Clubes em destaque"></div>
+    </div>
+    <div class="section-header">
+      <div class="section-left">
+        <span class="section-eyebrow" id="catalogEyebrow">🛍️ Catálogo</span>
+        <h2 class="section-title" id="catalogTitle">TODOS OS PRODUTOS</h2>
+      </div>
+      <div class="count" id="countLabel" hidden>0 produtos</div>
+    </div>
+    <p class="catalog-load-status" id="catalogLoadStatus" role="status">Carregando catálogo…</p>
+    <button type="button" class="catalog-clear" id="catalogRetry" hidden>Tentar novamente</button>
+    <button type="button" class="catalog-filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="filterPanel">Filtros</button>
+    <button type="button" class="catalog-filter-overlay" id="filterOverlay" aria-label="Fechar filtros" tabindex="-1" hidden></button>
+    <div class="catalog-layout">
+      <aside class="catalog-filters" id="filterPanel" aria-label="Filtros do catálogo">
+        <div class="catalog-filters-heading">
+          <h3>Filtros</h3>
+          <button class="catalog-filter-close" type="button" id="filterClose">Ver resultados</button>
+        </div>
+        <label class="catalog-field">Buscar camisa
+          <input type="search" id="catalogSearch" placeholder="Time, temporada ou código" oninput="filterProducts(this.value)">
+        </label>
+        <div id="catalogFacets"></div>
+        <button type="button" class="catalog-clear" onclick="clearCatalogFilters()">Limpar filtros</button>
+      </aside>
+      <div class="catalog-results">
+        <div class="grid" id="grid"></div>
+        <nav class="pagination" id="pagination" aria-label="Páginas do catálogo"></nav>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo-wrap">
+      <img src="logo.png" alt="Arquibancada Store" class="footer-logo-img">
+    </div>
+    <p class="footer-copy">© <span id="copyrightYear">2026</span> Arquibancada Store · Todos os direitos reservados</p>
+    
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  
+
+  <!-- PÁGINA DO PRODUTO -->
+  <dialog class="product-page" id="productPage" aria-label="Detalhes do produto"></dialog>
+
+  <script src="catalogo-config.js"></script>
+  <script src="catalog-search.js"></script>
+  <script src="script.js"></script>
+  <script type="module" src="./storefront-catalog.js"></script>
+</body>
+</html>
